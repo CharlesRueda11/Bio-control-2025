@@ -1,0 +1,2358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ 
+    <title>Control de Calidad de Alimentos Certificado - Bio Control Care</title>  
+    <meta name="keywords" content="análisis alimentos Bucaramanga, laboratorio certificado INVIMA, análisis microbiológicos alimentos, control calidad bebidas alcohólicas">
+    <meta name="description" content="Control de calidad de alimentos certificado por INVIMA. Laboratorio #202 autorizado. Análisis microbiológicos, fisicoquímicos, metales pesados. Seguridad alimentaria en Bucaramanga.">
+    <meta name="robots" content="index, all, follow">
+    <meta name="author" content="Bio Control Care">
+
+    <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="../../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../css/style.css">    
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/custom.css">
+    <link rel="stylesheet" href="../../plugin/components/Font Awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../../plugin/whatsapp-chat-support.css">
+    
+    <style>
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 50%, #388E3C 100%);
+            color: white;
+            padding: 120px 0 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M30,10 C50,5 70,15 90,10 C95,30 85,50 90,70 C70,75 50,65 30,70 C25,50 35,30 30,10 Z" fill="rgba(255,255,255,0.08)"/></svg>');
+            animation: floatFood 18s ease-in-out infinite;
+        }
+        
+        @keyframes floatFood {
+            0%, 100% { transform: translateX(0px) rotate(0deg); }
+            33% { transform: translateX(-15px) rotate(2deg); }
+            66% { transform: translateX(10px) rotate(-1deg); }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .certification-badge {
+            background: rgba(255,255,255,0.25);
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255,255,255,0.4);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+            animation: glowFood 3s ease-in-out infinite;
+            font-size: 1rem;
+        }
+        
+        @keyframes glowFood {
+            0%, 100% { box-shadow: 0 0 25px rgba(76,175,80,0.4); }
+            50% { box-shadow: 0 0 45px rgba(76,175,80,0.7); }
+        }
+        
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-bottom: 25px;
+        }
+        
+        .stat-item {
+            text-align: left;
+            background: rgba(255,255,255,0.15);
+            padding: 15px 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .stat-item strong {
+            display: block;
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+            color: #E8F5E8;
+        }
+        
+        .stat-item span {
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+        
+        .hero-image-container {
+            position: relative;
+        }
+        
+        .hero-image {
+            position: relative;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.3);
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .compliance-floating-card {
+            position: absolute;
+            bottom: -40px;
+            right: -30px;
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+            max-width: 320px;
+            animation: floatCard 4s ease-in-out infinite;
+        }
+        
+        @keyframes floatCard {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .compliance-header {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .compliance-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .compliance-subtitle {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+        
+        .compliance-list {
+            color: #333;
+            font-size: 0.9rem;
+        }
+        
+        .compliance-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .compliance-item i {
+            color: #4CAF50;
+            font-size: 1rem;
+        }
+        
+        .compliance-item strong {
+            color: #2E7D32;
+            min-width: 80px;
+        }
+        
+        .invima-badge {
+            background: linear-gradient(135deg, #fff3e0, #ffcc02);
+            color: #E65100;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 15px;
+            border: 2px solid rgba(230,81,0,0.2);
+        }
+        
+        .invima-badge i {
+            color: #FF9800;
+            margin-right: 5px;
+        }
+        
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #2E7D32;
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        /* Breadcrumb */
+        .breadcrumb-section {
+            background: #f8f9fa;
+            padding: 20px 0;
+        }
+
+        .breadcrumb {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .breadcrumb-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+            content: '/';
+            margin-right: 10px;
+            color: #999;
+        }
+
+        .breadcrumb-item a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        .breadcrumb-item a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Grid system */
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -15px;
+        }
+        
+        .col-lg-4, .col-lg-6, .col-lg-8, .col-lg-10, .col-lg-12 {
+            padding: 0 15px;
+        }
+        
+        .col-lg-4 {
+            flex: 0 0 33.333333%;
+            max-width: 33.333333%;
+        }
+        
+        .col-lg-6 {
+            flex: 0 0 50%;
+            max-width: 50%;
+        }
+        
+        .col-lg-8 {
+            flex: 0 0 66.666667%;
+            max-width: 66.666667%;
+        }
+        
+        .col-lg-10 {
+            flex: 0 0 83.333333%;
+            max-width: 83.333333%;
+        }
+        
+        .col-lg-12 {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+        
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .mb-4 {
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .col-lg-4, .col-lg-6, .col-lg-8, .col-lg-10 {
+                flex: 0 0 100%;
+                max-width: 100%;
+                margin-bottom: 30px;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .compliance-floating-card {
+                position: static;
+                margin-top: 30px;
+                max-width: 100%;
+            }
+            
+            .hero-stats {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 80px 0 60px 0;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Analysis Section Styles */
+.analysis-section {
+    background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+    padding: 80px 0;
+}
+
+.analysis-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(46,125,50,0.15);
+    transition: all 0.4s ease;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    border: 3px solid transparent;
+}
+
+.analysis-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(76,175,80,0.2), transparent);
+    transition: left 0.6s;
+}
+
+.analysis-card:hover::before {
+    left: 100%;
+}
+
+.analysis-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(46,125,50,0.25);
+    border-color: #4CAF50;
+}
+
+.analysis-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 2.2rem;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.icon-microbiologico { background: linear-gradient(135deg, #9C27B0, #7B1FA2); }
+.icon-fisicoquimico { background: linear-gradient(135deg, #FF9800, #F57C00); }
+.icon-metales { background: linear-gradient(135deg, #F44336, #D32F2F); }
+.icon-alcoholicas { background: linear-gradient(135deg, #673AB7, #512DA8); }
+.icon-superficies { background: linear-gradient(135deg, #607D8B, #455A64); }
+
+.analysis-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2E7D32;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.analysis-list {
+    list-style: none;
+    padding: 0;
+    position: relative;
+    z-index: 2;
+    text-align: left;
+}
+
+.analysis-list li {
+    padding: 8px 0;
+    color: #666;
+    position: relative;
+    padding-left: 25px;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.analysis-list li::before {
+    content: '🔬';
+    position: absolute;
+    left: 0;
+    font-size: 1rem;
+}
+
+/* Products Section */
+.products-section {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.products-container {
+    background: white;
+    padding: 60px 50px;
+    border-radius: 25px;
+    box-shadow: 0 25px 80px rgba(46,125,50,0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.products-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(76,175,80,0.08) 0%, transparent 70%);
+    animation: rotateProducts 35s linear infinite;
+}
+
+@keyframes rotateProducts {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* CTA Section */
+.cta-section {
+    background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M20,20 C40,10 60,30 80,20 C90,40 70,60 80,80 C60,90 40,70 20,80 C10,60 30,40 20,20 Z" fill="rgba(255,255,255,0.1)" opacity="0.6"/></svg>');
+    animation: rippleFood 12s ease-in-out infinite;
+}
+
+@keyframes rippleFood {
+    0%, 100% { opacity: 0.3; transform: scale(1) rotate(0deg); }
+    50% { opacity: 0.1; transform: scale(1.2) rotate(180deg); }
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+}
+
+.cta-title {
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.cta-subtitle {
+    font-size: 1.3rem;
+    opacity: 0.95;
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-custom {
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+.btn-primary-custom {
+    background: #25D366;
+    color: white;
+    border: 2px solid #25D366;
+}
+
+.btn-primary-custom:hover {
+    background: #20b358;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+    text-decoration: none;
+}
+
+.btn-secondary-custom {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary-custom:hover {
+    background: white;
+    color: #2E7D32;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+    text-decoration: none;
+}
+
+/* WhatsApp Styles */
+@keyframes whatsappPulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.7; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+#whatsapp-float div:first-child:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+}
+
+#floating-buttons > div {
+    animation: slideInRight 0.5s ease-out;
+}
+
+@keyframes slideInRight {
+    from { transform: translateX(100px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* Products Section Styles - FALTABA */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+    z-index: 3;
+}
+
+.products-container .section-title {
+    color: #2E7D32;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.products-container .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    border-radius: 2px;
+    animation: expandLine 1s ease-out 0.5s both;
+}
+
+.product-category-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px 25px;
+    border-left: 5px solid #4CAF50;
+    box-shadow: 0 12px 35px rgba(46,125,50,0.12);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    height: 100%;
+    margin-bottom: 30px;
+}
+
+.product-category-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(76,175,80,0.15), transparent);
+    transform: rotate(-45deg);
+    transition: all 0.7s ease;
+    opacity: 0;
+}
+
+.product-category-card:hover::before {
+    opacity: 1;
+    transform: rotate(-45deg) translate(50%, 50%);
+}
+
+.product-category-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(46,125,50,0.2);
+    border-left-color: #2E7D32;
+    border-left-width: 6px;
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.category-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.icon-carnicos { background: linear-gradient(135deg, #FF6B6B, #E53E3E); }
+.icon-lacteos { background: linear-gradient(135deg, #4FC3F7, #29B6F6); }
+.icon-bebidas { background: linear-gradient(135deg, #AB47BC, #8E24AA); }
+.icon-panaderia { background: linear-gradient(135deg, #FFB74D, #FB8C00); }
+.icon-conservas { background: linear-gradient(135deg, #81C784, #66BB6A); }
+.icon-especiales { background: linear-gradient(135deg, #A5D6A7, #81C784); }
+
+.category-header h4 {
+    color: #2E7D32;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 0;
+    flex: 1;
+}
+
+.category-list {
+    position: relative;
+    z-index: 2;
+}
+
+.product-item {
+    padding: 5px 0;
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.product-category-card:hover .product-item {
+    color: #333;
+}
+
+.specialty-highlight {
+    background: linear-gradient(135deg, #fff3e0, #ffcc02);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    overflow: hidden;
+    border: 3px solid rgba(255,152,0,0.3);
+}
+
+.specialty-highlight::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,193,7,0.2) 0%, transparent 70%);
+    animation: pulse 4s ease-in-out infinite;
+}
+
+.specialty-highlight .highlight-content {
+    position: relative;
+    z-index: 2;
+}
+
+.specialty-highlight .highlight-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #FFD700, #FFA000);
+    border-radius: 50%;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: white;
+    animation: bounce 3s infinite;
+}
+
+.specialty-highlight h4 {
+    color: #E65100;
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.specialty-highlight p {
+    color: #BF360C;
+    font-size: 1.1rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Additional Services Styles - FALTABA */
+.additional-services-section {
+    background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+    padding: 80px 0;
+}
+
+.services-container {
+    background: white;
+    padding: 60px 50px;
+    border-radius: 25px;
+    box-shadow: 0 25px 80px rgba(156,39,176,0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.services-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(156,39,176,0.08) 0%, transparent 70%);
+    animation: rotateServices 35s linear infinite;
+}
+
+@keyframes rotateServices {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.service-card {
+    background: white;
+    border-radius: 20px;
+    padding: 35px 30px;
+    border-left: 5px solid #9C27B0;
+    box-shadow: 0 12px 35px rgba(156,39,176,0.12);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    height: 100%;
+    margin-bottom: 30px;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(156,39,176,0.15), transparent);
+    transform: rotate(-45deg);
+    transition: all 0.7s ease;
+    opacity: 0;
+}
+
+.service-card:hover::before {
+    opacity: 1;
+    transform: rotate(-45deg) translate(50%, 50%);
+}
+
+.service-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(156,39,176,0.2);
+    border-left-color: #7B1FA2;
+    border-left-width: 6px;
+}
+
+.service-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.icon-bpm { background: linear-gradient(135deg, #4CAF50, #2E7D32); }
+.icon-muestreo { background: linear-gradient(135deg, #FF9800, #F57C00); }
+.icon-puntos-criticos { background: linear-gradient(135deg, #F44336, #D32F2F); }
+.icon-sanitizacion { background: linear-gradient(135deg, #2196F3, #1976D2); }
+
+.service-card:hover .service-icon {
+    transform: rotate(360deg) scale(1.15);
+}
+
+.service-title {
+    color: #7B1FA2;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 2;
+    transition: color 0.3s ease;
+}
+
+.service-card:hover .service-title {
+    color: #6A1B9A;
+}
+
+.service-description {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+    position: relative;
+    z-index: 2;
+    transition: color 0.3s ease;
+}
+
+.service-card:hover .service-description {
+    color: #333;
+}
+
+.highlight-section {
+    background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.highlight-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(76,175,80,0.2) 0%, transparent 70%);
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.highlight-section .highlight-content {
+    position: relative;
+    z-index: 2;
+}
+
+.highlight-section .highlight-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    border-radius: 50%;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: white;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 0.1; transform: scale(1.1); }
+}
+
+.highlight-text {
+    color: #2E7D32;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.highlight-text strong {
+    color: #1B5E20;
+}
+
+/* Responsive para nuevas secciones */
+@media (max-width: 992px) {
+    .services-container {
+        padding: 40px 30px;
+    }
+    
+    .products-container {
+        padding: 40px 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-container {
+        padding: 30px 20px;
+    }
+    
+    .products-container {
+        padding: 30px 20px;
+    }
+    
+    .service-card {
+        padding: 25px 20px;
+    }
+    
+    .product-category-card {
+        padding: 25px 20px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Start header -->
+    <header class="top-header">
+        <nav class="navbar header-nav navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="../../index.html"><img src="../../images/biones.png" alt="Bio Control Care"></a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-wd" aria-controls="navbar-wd" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbar-wd">
+                    <ul class="navbar-nav">
+                        <li><a class="nav-link" href="../../index.html">Inicio</a></li>
+                        <li><a class="nav-link" href="../../nosotros.html">Nosotros</a></li>
+                        <li><a class="nav-link active" href="../../servicios.html">Servicios</a></li>
+                        <li><a class="nav-link" href="../../contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- End header -->
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../../index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="../../servicios.html">Servicios</a></li>
+                    <li class="breadcrumb-item active">Control de Alimentos</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="hero-content fade-in">
+                        <div class="certification-badge">
+                            <i class="fa fa-shield"></i> 
+                            CUMPLIMIENTO NORMATIVO INVIMA Y ESTÁNDARES INTERNACIONALES
+                        </div>
+                        
+                        <h1 class="hero-title">Control de Calidad de Alimentos Certificado</h1>
+                        
+                        <p class="hero-subtitle">
+                            Análisis especializado bajo normativas INVIMA y estándares internacionales para alimentos, 
+                            bebidas y materias primas. Garantizamos la seguridad alimentaria en toda la cadena productiva.
+                        </p>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <strong><i class="fa fa-flask"></i> 5 Categorías</strong>
+                                <span>Análisis completos</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong><i class="fa fa-clock-o"></i> 5-8 días</strong>
+                                <span>Tiempo de entrega</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong><i class="fa fa-certificate"></i> Lab. #202</strong>
+                                <span>Certificado Minsalud</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="hero-image-container">
+                        <div class="hero-image">
+    <img src="../../images/alimentos.webp" 
+                                 alt="Laboratorio Bio Control Care realizando análisis microbiológicos de alimentos">
+                        </div>
+                        
+                        <div class="compliance-floating-card">
+                            <div class="compliance-header">
+                                <div class="compliance-title">Normativas Cumplidas</div>
+                                <div class="compliance-subtitle">Certificación Oficial</div>
+                            </div>
+                            
+                            <div class="compliance-list">
+                                <div class="compliance-item">
+                                    <i class="fa fa-check-circle"></i>
+                                    <strong>INVIMA:</strong>
+                                    <span>Normativas nacionales</span>
+                                </div>
+                                <div class="compliance-item">
+                                    <i class="fa fa-check-circle"></i>
+                                    <strong>ISO:</strong>
+                                    <span>Estándares internacionales</span>
+                                </div>
+                                <div class="compliance-item">
+                                    <i class="fa fa-check-circle"></i>
+                                    <strong>HACCP:</strong>
+                                    <span>Seguridad alimentaria</span>
+                                </div>
+                                <div class="compliance-item">
+                                    <i class="fa fa-check-circle"></i>
+                                    <strong>BPM:</strong>
+                                    <span>Buenas prácticas</span>
+                                </div>
+                            </div>
+                            
+                            <div class="invima-badge">
+                                <i class="fa fa-star"></i>
+                                Especialistas en Bebidas Alcohólicas y Productos Cárnicos
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Analysis Types Section -->
+    <section class="section analysis-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Tipos de Análisis Disponibles</h2>
+            <p class="section-subtitle fade-in">
+                Realizamos análisis completos bajo normativas INVIMA y estándares internacionales 
+                para garantizar la seguridad alimentaria en toda la cadena productiva.
+            </p>
+            
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="analysis-card fade-in">
+                        <div class="analysis-icon icon-microbiologico">
+                            <i class="fa fa-search"></i>
+                        </div>
+                        <h3 class="analysis-title">Análisis Microbiológicos</h3>
+                        <ul class="analysis-list">
+                            <li><strong>Salmonella:</strong> Detección específica</li>
+                            <li><strong>E. coli:</strong> Contaminación fecal</li>
+                            <li><strong>Listeria monocytogenes:</strong> Patógeno crítico</li>
+                            <li><strong>Mohos y levaduras:</strong> Deterioro</li>
+                            <li><strong>Mesófilas aerobias:</strong> Higiene general</li>
+                            <li><strong>Enterobacterias:</strong> Calidad sanitaria</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="analysis-card fade-in">
+                        <div class="analysis-icon icon-fisicoquimico">
+                            <i class="fa fa-flask"></i>
+                        </div>
+                        <h3 class="analysis-title">Análisis Fisicoquímicos</h3>
+                        <ul class="analysis-list">
+                            <li><strong>pH y acidez:</strong> Balance químico</li>
+                            <li><strong>°Brix:</strong> Contenido de azúcares</li>
+                            <li><strong>Humedad:</strong> Conservación</li>
+                            <li><strong>Cenizas:</strong> Contenido mineral</li>
+                            <li><strong>Grasa total:</strong> Composición</li>
+                            <li><strong>Proteínas:</strong> Valor nutricional</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="analysis-card fade-in">
+                        <div class="analysis-icon icon-metales">
+                            <i class="fa fa-warning"></i>
+                        </div>
+                        <h3 class="analysis-title">Metales Pesados</h3>
+                        <ul class="analysis-list">
+                            <li><strong>Plomo (Pb):</strong> Neurotóxico</li>
+                            <li><strong>Mercurio (Hg):</strong> Contaminante crítico</li>
+                            <li><strong>Cadmio (Cd):</strong> Cancerígeno</li>
+                            <li><strong>Arsénico (As):</strong> Tóxico acumulativo</li>
+                            <li><strong>Cromo hexavalente:</strong> Industrial</li>
+                            <li><strong>Zinc y Cobre:</strong> Esenciales/tóxicos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="analysis-card fade-in">
+                        <div class="analysis-icon icon-alcoholicas">
+                            <i class="fa fa-glass"></i>
+                        </div>
+                        <h3 class="analysis-title">Bebidas Alcohólicas</h3>
+                        <ul class="analysis-list">
+                            <li><strong>Grado alcohólico:</strong> % Vol certificado</li>
+                            <li><strong>Metanol:</strong> Seguridad crítica</li>
+                            <li><strong>Aldehídos:</strong> Calidad organoléptica</li>
+                            <li><strong>Ésteres:</strong> Perfil aromático</li>
+                            <li><strong>Acidez volátil:</strong> Defectos</li>
+                            <li><strong>pH y extracto seco:</strong> Características</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4">
+                    <div class="analysis-card fade-in">
+                        <div class="analysis-icon icon-superficies">
+                            <i class="fa fa-home"></i>
+                        </div>
+                        <h3 class="analysis-title">Superficies y Ambientes</h3>
+                        <ul class="analysis-list">
+                            <li><strong>Mesófilas aerobias:</strong> Limpieza general</li>
+                            <li><strong>Coliformes:</strong> Contaminación fecal</li>
+                            <li><strong>S. aureus:</strong> Manipulación</li>
+                            <li><strong>Levaduras:</strong> Higiene ambiental</li>
+                            <li><strong>Aire ambiental:</strong> Calidad microbiológica</li>
+                            <li><strong>Agua de procesos:</strong> Sistemas internos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-container">
+                <div class="section-header">
+                    <h3 class="section-title">
+                        <i class="fa fa-cutlery"></i> Productos y Matrices que Analizamos
+                    </h3>
+                    <p class="section-subtitle">
+                        Experiencia especializada en análisis de una amplia gama de productos alimentarios
+                        y matrices complejas según normativa nacional e internacional.
+                    </p>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="product-category-card">
+                            <div class="category-header">
+                                <div class="category-icon icon-carnicos">
+                                    <i class="fa fa-cutlery"></i>
+                                </div>
+                                <h4>Productos Cárnicos y Proteicos</h4>
+                            </div>
+                            <div class="category-list">
+                                <div class="product-item">• Carnes frescas y congeladas</div>
+                                <div class="product-item">• Embutidos y jamones</div>
+                                <div class="product-item">• Productos avícolas</div>
+                                <div class="product-item">• Pescados y mariscos</div>
+                                <div class="product-item">• Productos curados</div>
+                                <div class="product-item">• Conservas cárnicas</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="product-category-card">
+                            <div class="category-header">
+                                <div class="category-icon icon-lacteos">
+                                    <i class="fa fa-tint"></i>
+                                </div>
+                                <h4>Lácteos y Derivados</h4>
+                            </div>
+                            <div class="category-list">
+                                <div class="product-item">• Leche cruda y pasteurizada</div>
+                                <div class="product-item">• Quesos frescos y madurados</div>
+                                <div class="product-item">• Yogur y productos fermentados</div>
+                                <div class="product-item">• Mantequilla y cremas</div>
+                                <div class="product-item">• Helados y postres lácteos</div>
+                                <div class="product-item">• Leches saborizadas</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="product-category-card">
+                            <div class="category-header">
+                                <div class="category-icon icon-bebidas">
+                                    <i class="fa fa-glass"></i>
+                                </div>
+                                <h4>Bebidas Especializadas</h4>
+                            </div>
+                            <div class="category-list">
+                                <div class="product-item"><strong>• Cerveza artesanal y comercial</strong></div>
+                                <div class="product-item"><strong>• Licores y destilados</strong></div>
+                                <div class="product-item">• Vinos y espumosos</div>
+                                <div class="product-item">• Bebidas no alcohólicas</div>
+                                <div class="product-item">• Jugos y néctares</div>
+                                <div class="product-item">• Bebidas energizantes</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="product-category-card">
+                            <div class="category-header">
+                                <div class="category-icon icon-panaderia">
+                                    <i class="fa fa-birthday-cake"></i>
+                                </div>
+                                <h4>Panadería y Confitería</h4>
+                            </div>
+                            <div class="category-list">
+                                <div class="product-item">• Panes y productos horneados</div>
+                                <div class="product-item">• Pasteles y tortas</div>
+                                <div class="product-item">• Galletas y snacks</div>
+                                <div class="product-item">• Chocolates y dulces</div>
+                                <div class="product-item">• Masas y harinas</div>
+                                <div class="product-item">• Productos de repostería</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="product-category-card">
+                            <div class="category-header">
+                                <div class="category-icon icon-conservas">
+                                    <i class="fa fa-archive"></i>
+                                </div>
+                                <h4>Conservas y Enlatados</h4>
+                            </div>
+                            <div class="category-list">
+                                <div class="product-item">• Conservas vegetales</div>
+                                <div class="product-item">• Conservas cárnicas</div>
+                                <div class="product-item">• Encurtidos y salsas</div>
+                                <div class="product-item">• Mermeladas y jaleas</div>
+                                <div class="product-item">• Productos en aceite</div>
+                                <div class="product-item">• Alimentos enlatados</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="product-category-card">
+                            <div class="category-header">
+                                <div class="category-icon icon-especiales">
+                                    <i class="fa fa-leaf"></i>
+                                </div>
+                                <h4>Productos Especiales</h4>
+                            </div>
+                            <div class="category-list">
+                                <div class="product-item">• Condimentos y especias</div>
+                                <div class="product-item">• Aceites y grasas</div>
+                                <div class="product-item">• Materias primas alimentarias</div>
+                                <div class="product-item">• Productos farmacéuticos</div>
+                                <div class="product-item">• Suplementos nutricionales</div>
+                                <div class="product-item">• Agua de procesos industriales</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="specialty-highlight">
+                    <div class="highlight-content">
+                        <div class="highlight-icon">
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <h4>Especialización Destacada</h4>
+                        <p>
+                            <strong>Bebidas Alcohólicas:</strong> Contamos con experiencia especializada en análisis 
+                            de cerveza, licores y destilados, incluyendo determinación de grado alcohólico, 
+                            metanol y perfil de calidad según normativas INVIMA para registro sanitario.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services Section -->
+    <section class="additional-services-section">
+        <div class="container">
+            <div class="services-container">
+                <div class="section-header">
+                    <h3 class="section-title">
+                        <i class="fa fa-plus-circle"></i> Servicios Complementarios Especializados
+                    </h3>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-bpm">
+                                <i class="fa fa-cogs"></i>
+                            </div>
+                            <h5 class="service-title">Implementación BPM y HACCP</h5>
+                            <p class="service-description">
+                                Asesoría especializada en implementación de Buenas Prácticas de Manufactura 
+                                y sistemas HACCP para garantizar la seguridad alimentaria en procesos productivos.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-muestreo">
+                                <i class="fa fa-flask"></i>
+                            </div>
+                            <h5 class="service-title">Muestreo en Líneas de Producción</h5>
+                            <p class="service-description">
+                                Toma de muestras profesional directamente en líneas de producción, 
+                                con protocolos de cadena de custodia y preservación específicos por matriz.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-puntos-criticos">
+                                <i class="fa fa-crosshairs"></i>
+                            </div>
+                            <h5 class="service-title">Monitoreo de Puntos Críticos</h5>
+                            <p class="service-description">
+                                Seguimiento continuo de puntos críticos de control (PCC) en procesos alimentarios 
+                                para prevenir riesgos y garantizar calidad constante.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-sanitizacion">
+                                <i class="fa fa-shield"></i>
+                            </div>
+                            <h5 class="service-title">Validación de Sanitización</h5>
+                            <p class="service-description">
+                                Verificación de eficacia de procesos de limpieza y desinfección 
+                                en equipos, superficies y ambientes de producción alimentaria.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="highlight-section">
+                    <div class="highlight-content">
+                        <div class="highlight-icon">
+                            <i class="fa fa-graduation-cap"></i>
+                        </div>
+                        <p class="highlight-text">
+                            <strong>Capacitación incluida:</strong> Ofrecemos capacitación especializada en manipulación 
+                            de alimentos, interpretación de resultados analíticos y mantenimiento de sistemas de calidad 
+                            para su equipo de trabajo sin costo adicional.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2 class="cta-title">¿Necesita Control de Calidad para sus Alimentos?</h2>
+                <p class="cta-subtitle">
+                    Garantizamos la seguridad alimentaria en toda la cadena productiva con análisis certificados 
+                    bajo normativas INVIMA y estándares internacionales. Laboratorio #202 autorizado por Minsalud.
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito análisis de control de calidad para alimentos. ¿Podrían ayudarme con información sobre los parámetros disponibles y proceso?" 
+                       class="btn-custom btn-primary-custom" target="_blank">
+                        <i class="fa fa-whatsapp"></i>
+                        Cotizar por WhatsApp
+                    </a>
+                    
+                    <a href="../../contacto.html" class="btn-custom btn-secondary-custom">
+                        <i class="fa fa-file-text"></i>
+                        Formulario de Cotización
+                    </a>
+                    
+                    <a href="tel:3246468535" class="btn-custom btn-secondary-custom">
+                        <i class="fa fa-phone"></i>
+                        Llamar Ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start Footer -->
+    <footer class="footer-box">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p class="footer-company-name">All Rights Reserved. &copy; 2025 <a href="../../index.html">Bio Control Care</a> | Certificado Resolución 01598 de 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <a href="#" id="scroll-to-top" class="new-btn-d br-2"><i class="fa fa-angle-up"></i></a>
+
+    <!-- Botones Flotantes Mejorados -->
+    <div id="floating-buttons">
+        <!-- Botón WhatsApp Mejorado -->
+        <div id="whatsapp-float" style="position: fixed; right: 30px; bottom: 30px; z-index: 1000;">
+            <div class="whatsapp-tooltip" style="position: absolute; right: 80px; top: 50%; transform: translateY(-50%); background: #128C7E; color: white; padding: 12px 18px; border-radius: 20px; font-size: 14px; font-weight: bold; white-space: nowrap; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3); opacity: 0; visibility: hidden; transition: all 0.3s ease; pointer-events: none;">
+                ¡Control de calidad alimentaria certificado!
+                <div style="position: absolute; right: -8px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 8px solid #128C7E; border-top: 8px solid transparent; border-bottom: 8px solid transparent;"></div>
+            </div>
+            
+            <div onclick="openWhatsAppWithMessage()" style="background: linear-gradient(135deg, #25D366, #128C7E); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4); cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;" 
+                 onmouseover="showWhatsAppTooltip()" onmouseout="hideWhatsAppTooltip()">
+                
+                <!-- Efecto de pulse -->
+                <div style="position: absolute; width: 100%; height: 100%; border-radius: 50%; background: rgba(37, 211, 102, 0.3); animation: whatsappPulse 2s infinite;"></div>
+                
+                <i class="fa fa-whatsapp" style="color: white; font-size: 1.8rem; position: relative; z-index: 2;"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- CSS adicional para CTA y efectos finales -->
+    <style>
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            padding: 80px 0;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M20,20 C40,10 60,30 80,20 C90,40 70,60 80,80 C60,90 40,70 20,80 C10,60 30,40 20,20 Z" fill="rgba(255,255,255,0.1)" opacity="0.6"/></svg>');
+            animation: rippleFood 12s ease-in-out infinite;
+        }
+        
+        @keyframes rippleFood {
+            0%, 100% { opacity: 0.3; transform: scale(1) rotate(0deg); }
+            50% { opacity: 0.1; transform: scale(1.2) rotate(180deg); }
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cta-title {
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+        
+        .cta-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn-custom {
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+        
+        .btn-primary-custom {
+            background: #25D366;
+            color: white;
+            border: 2px solid #25D366;
+        }
+        
+        .btn-primary-custom:hover {
+            background: #20b358;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+            text-decoration: none;
+        }
+        
+        .btn-secondary-custom {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-secondary-custom:hover {
+            background: white;
+            color: #2E7D32;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+            text-decoration: none;
+        }
+        
+        /* WhatsApp Float Styles */
+        @keyframes whatsappPulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.7;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Efectos hover mejorados */
+        #whatsapp-float div:first-child:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            #whatsapp-float {
+                right: 20px;
+                bottom: 20px;
+            }
+            
+            .cta-title {
+                font-size: 2.2rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* Animación de entrada */
+        #floating-buttons > div {
+            animation: slideInRight 0.5s ease-out;
+        }
+
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        /* Animaciones de las tarjetas por categorías con delays */
+        .analysis-card:nth-child(1) { animation: fadeInUp 0.8s ease 0.1s both; }
+        .analysis-card:nth-child(2) { animation: fadeInUp 0.8s ease 0.2s both; }
+        .analysis-card:nth-child(3) { animation: fadeInUp 0.8s ease 0.3s both; }
+        .analysis-card:nth-child(4) { animation: fadeInUp 0.8s ease 0.4s both; }
+        .analysis-card:nth-child(5) { animation: fadeInUp 0.8s ease 0.5s both; }
+        
+        .product-category-card:nth-child(1) { animation: slideInLeft 0.6s ease 0.1s both; }
+        .product-category-card:nth-child(2) { animation: fadeInUp 0.6s ease 0.2s both; }
+        .product-category-card:nth-child(3) { animation: slideInRight 0.6s ease 0.3s both; }
+        .product-category-card:nth-child(4) { animation: slideInLeft 0.6s ease 0.4s both; }
+        .product-category-card:nth-child(5) { animation: fadeInUp 0.6s ease 0.5s both; }
+        .product-category-card:nth-child(6) { animation: slideInRight 0.6s ease 0.6s both; }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+
+    <script src="../../plugin/components/jQuery/jquery-1.11.3.min.js"></script>
+    <script src="../../plugin/components/moment/moment.min.js"></script>
+    <script src="../../plugin/components/moment/moment-timezone-with-data.min.js"></script>
+    <script src="../../plugin/whatsapp-chat-support.js"></script>
+    <script>
+        $('#button-w').whatsappChatSupport({
+            defaultMsg: '',
+        });
+    </script>
+
+    <script src="../../js/jquery.min.js"></script>
+    <script src="../../js/popper.min.js"></script>
+    <script src="../../js/bootstrap.min.js"></script>
+    <script src="../../js/jquery.magnific-popup.min.js"></script>
+    <script src="../../js/jquery.pogo-slider.min.js"></script> 
+    <script src="../../js/slider-index.js"></script>
+    <script src="../../js/smoothscroll.js"></script>
+    <script src="../../js/TweenMax.min.js"></script>
+    <script src="../../js/main.js"></script>
+    <script src="../../js/owl.carousel.min.js"></script>
+    <script src="../../js/isotope.min.js"></script>  
+    <script src="../../js/images-loded.min.js"></script>  
+    <script src="../../js/custom.js"></script>
+    
+    <!-- Chatbot Widget -->
+    <script src="../../js/chatbot-widget.js"></script>
+
+
+
+    <!-- Services Navigation Widget para Alimentos - Colores Verdes -->
+<!-- Agregar después de <script src="../../js/chatbot-widget.js"></script> -->
+
+<style>
+/* Services Navigation Widget - Colores específicos para Alimentos */
+.services-nav-widget {
+    position: fixed;
+    left: -280px;
+    bottom: 80px;
+    width: 300px;
+    background: white;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -10px 40px rgba(0,0,0,0.15);
+    z-index: 999;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-left: 5px solid #4CAF50; /* Verde alimentos */
+}
+
+.services-nav-widget.open {
+    left: 0;
+}
+
+.services-nav-toggle {
+    position: absolute;
+    right: -50px;
+    top: 20px;
+    width: 50px;
+    height: 80px;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32); /* Gradiente verde alimentos */
+    border-radius: 15px 15px 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: white;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 -5px 15px rgba(76,175,80,0.3);
+}
+
+.services-nav-toggle:hover {
+    background: linear-gradient(135deg, #2E7D32, #4CAF50); /* Hover invertido */
+    transform: scale(1.05);
+    box-shadow: 0 -8px 25px rgba(76,175,80,0.4);
+}
+
+.services-nav-toggle i {
+    transition: transform 0.3s ease;
+}
+
+.services-nav-widget.open .services-nav-toggle i {
+    transform: rotate(180deg);
+}
+
+.services-nav-header {
+    background: linear-gradient(135deg, #4CAF50, #2E7D32); /* Header verde alimentos */
+    color: white;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.services-nav-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="40" r="1" fill="rgba(255,255,255,0.08)"/><circle cx="40" cy="80" r="1.5" fill="rgba(255,255,255,0.06)"/></svg>');
+    animation: floatPattern 15s linear infinite;
+}
+
+@keyframes floatPattern {
+    0% { transform: translateX(-50px); }
+    100% { transform: translateX(50px); }
+}
+
+.services-nav-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.services-nav-subtitle {
+    font-size: 0.8rem;
+    opacity: 0.9;
+    margin: 5px 0 0 0;
+    position: relative;
+    z-index: 2;
+}
+
+.services-nav-content {
+    padding: 15px 0;
+    max-height: 300px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #4CAF50 #f0f0f0; /* Scrollbar verde */
+}
+
+.services-nav-content::-webkit-scrollbar {
+    width: 4px;
+}
+
+.services-nav-content::-webkit-scrollbar-track {
+    background: #f0f0f0;
+}
+
+.services-nav-content::-webkit-scrollbar-thumb {
+    background: #4CAF50; /* Thumb verde */
+    border-radius: 2px;
+}
+
+.service-nav-item {
+    display: block;
+    text-decoration: none;
+    padding: 10px 20px;
+    color: #333;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-nav-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(76,175,80,0.1), transparent); /* Efecto verde */
+    transition: width 0.3s ease;
+}
+
+.service-nav-item:hover::before {
+    width: 100%;
+}
+
+.service-nav-item:hover {
+    background: rgba(76,175,80,0.05); /* Hover verde suave */
+    border-left-color: #4CAF50; /* Borde verde */
+    color: #2E7D32; /* Texto verde oscuro */
+    text-decoration: none;
+    transform: translateX(5px);
+}
+
+.service-nav-item.active {
+    background: linear-gradient(90deg, rgba(76,175,80,0.15), rgba(76,175,80,0.05)); /* Gradiente verde activo */
+    border-left-color: #2E7D32; /* Borde verde oscuro */
+    color: #2E7D32; /* Texto verde oscuro */
+    font-weight: 600;
+}
+
+.service-nav-item.active::after {
+    content: '';
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background: #FF9800; /* Punto naranja activo para contraste */
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; transform: translateY(-50%) scale(1); }
+    50% { opacity: 0.7; transform: translateY(-50%) scale(1.2); }
+}
+
+.service-nav-icon {
+    display: inline-block;
+    width: 18px;
+    margin-right: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #4CAF50; /* Iconos verdes */
+    transition: all 0.3s ease;
+}
+
+.service-nav-item:hover .service-nav-icon {
+    color: #2E7D32; /* Icono hover verde oscuro */
+    transform: scale(1.1);
+}
+
+.service-nav-item.active .service-nav-icon {
+    color: #2E7D32; /* Icono activo verde oscuro */
+}
+
+.service-nav-text {
+    font-size: 0.85rem;
+    line-height: 1.3;
+}
+
+.services-nav-footer {
+    padding: 12px 20px;
+    background: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+    text-align: center;
+}
+
+.nav-cta-button {
+    background: linear-gradient(135deg, #25D366, #20b358);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-cta-button:hover {
+    background: linear-gradient(135deg, #20b358, #1a9648);
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37,211,102,0.3);
+}
+
+/* Responsive - Móvil */
+@media (max-width: 768px) {
+    .services-nav-widget {
+        width: 260px;
+        left: -240px;
+        bottom: 70px;
+    }
+    
+    .services-nav-toggle {
+        right: -40px;
+        width: 40px;
+        height: 60px;
+        font-size: 1rem;
+    }
+    
+    .services-nav-content {
+        max-height: 250px;
+    }
+    
+    .service-nav-item {
+        padding: 8px 15px;
+    }
+    
+    .service-nav-text {
+        font-size: 0.8rem;
+    }
+}
+
+/* Auto-hide cuando se hace scroll hacia abajo */
+.services-nav-widget.scroll-hidden {
+    transform: translateY(100px);
+    opacity: 0.3;
+}
+
+/* Animación de entrada */
+.services-nav-widget {
+    animation: slideInFromBottom 0.6s ease-out;
+}
+
+@keyframes slideInFromBottom {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+</style>
+
+<!-- Widget HTML -->
+<div id="servicesNavWidget" class="services-nav-widget">
+    <!-- Toggle Button -->
+    <div class="services-nav-toggle" onclick="toggleServicesNav()">
+        <i class="fa fa-chevron-right"></i>
+    </div>
+    
+    <!-- Header -->
+    <div class="services-nav-header">
+        <h4 class="services-nav-title">Nuestros Servicios</h4>
+        <p class="services-nav-subtitle">Navegación rápida</p>
+    </div>
+    
+    <!-- Content -->
+    <div class="services-nav-content">
+        <a href="../agua-potable/index.html" class="service-nav-item" data-service="agua-potable">
+            <span class="service-nav-icon">
+                <i class="fa fa-tint"></i>
+            </span>
+            <span class="service-nav-text">Análisis de Agua Potable</span>
+        </a>
+        
+        <a href="../piscinas/index.html" class="service-nav-item" data-service="piscinas">
+            <span class="service-nav-icon">
+                <i class="fa fa-swimmer"></i>
+            </span>
+            <span class="service-nav-text">Control de Piscinas</span>
+        </a>
+        
+        <a href="#" class="service-nav-item active" data-service="alimentos">
+            <span class="service-nav-icon">
+                <i class="fa fa-apple"></i>
+            </span>
+            <span class="service-nav-text">Control de Alimentos</span>
+        </a>
+        
+        <a href="../vida-util/index.html" class="service-nav-item" data-service="vida-util">
+            <span class="service-nav-icon">
+                <i class="fa fa-hourglass-half"></i>
+            </span>
+            <span class="service-nav-text">Estudios Vida Útil</span>
+        </a>
+        
+        <a href="../tablas/index.html" class="service-nav-item" data-service="tablas">
+            <span class="service-nav-icon">
+                <i class="fa fa-utensils"></i>
+            </span>
+            <span class="service-nav-text">Tablas Nutricionales</span>
+        </a>
+        
+        <a href="../tanques/index.html" class="service-nav-item" data-service="tanques">
+            <span class="service-nav-icon">
+                <i class="fa fa-tint"></i>
+            </span>
+            <span class="service-nav-text">Lavado de Tanques</span>
+        </a>
+        
+        <a href="../capacitaciones/index.html" class="service-nav-item" data-service="capacitaciones">
+            <span class="service-nav-icon">
+                <i class="fa fa-graduation-cap"></i>
+            </span>
+            <span class="service-nav-text">Capacitaciones</span>
+        </a>
+        
+        <a href="../tramites/index.html" class="service-nav-item" data-service="tramites">
+            <span class="service-nav-icon">
+                <i class="fa fa-file-text"></i>
+            </span>
+            <span class="service-nav-text">Trámites INVIMA</span>
+        </a>
+    </div>
+    
+    <!-- Footer -->
+    <div class="services-nav-footer">
+        <a href="https://wa.me/573013516969?text=Hola, necesito información sobre control de calidad de alimentos certificado. ¿Podrían ayudarme con análisis microbiológicos y fisicoquímicos?" 
+           class="nav-cta-button" target="_blank">
+            <i class="fa fa-whatsapp"></i>
+            Cotizar Alimentos
+        </a>
+    </div>
+</div>
+
+<script>
+// JavaScript para el widget de navegación
+function toggleServicesNav() {
+    const widget = document.getElementById('servicesNavWidget');
+    widget.classList.toggle('open');
+    
+    const isOpen = widget.classList.contains('open');
+    localStorage.setItem('servicesNavOpen', isOpen);
+}
+
+let lastScrollTop = 0;
+function handleScroll() {
+    const widget = document.getElementById('servicesNavWidget');
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+    
+    if (currentScroll > lastScrollTop && currentScroll > 200) {
+        widget.classList.add('scroll-hidden');
+    } else {
+        widget.classList.remove('scroll-hidden');
+    }
+    
+    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    const savedState = localStorage.getItem('servicesNavOpen');
+    if (savedState === 'true') {
+        document.getElementById('servicesNavWidget').classList.add('open');
+    }
+    
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    
+    // Auto-cierre en móvil al tocar fuera
+    document.addEventListener('click', function(e) {
+        const widget = document.getElementById('servicesNavWidget');
+        const isInsideWidget = widget.contains(e.target);
+        
+        if (!isInsideWidget && widget.classList.contains('open') && window.innerWidth <= 768) {
+            widget.classList.remove('open');
+            localStorage.setItem('servicesNavOpen', false);
+        }
+    });
+    
+    // Mostrar widget en primera visita (solo si no se ha visto antes)
+    if (!localStorage.getItem('servicesNavSeen')) {
+        setTimeout(() => {
+            const widget = document.getElementById('servicesNavWidget');
+            widget.classList.add('open');
+            localStorage.setItem('servicesNavSeen', 'true');
+            
+            setTimeout(() => {
+                widget.classList.remove('open');
+            }, 4000);
+        }, 4000);
+    }
+});
+</script>
+    
+
+
+
+
+    <script>
+    // Funciones para tooltips
+    function showWhatsAppTooltip() {
+        const tooltip = document.querySelector('.whatsapp-tooltip');
+        if (tooltip) {
+            tooltip.style.opacity = '1';
+            tooltip.style.visibility = 'visible';
+        }
+    }
+
+    function hideWhatsAppTooltip() {
+        const tooltip = document.querySelector('.whatsapp-tooltip');
+        if (tooltip) {
+            tooltip.style.opacity = '0';
+            tooltip.style.visibility = 'hidden';
+        }
+    }
+
+    // Función para WhatsApp con mensaje inteligente
+    function openWhatsAppWithMessage() {
+        const message = 'Hola, necesito análisis de control de calidad para alimentos. ¿Podrían ayudarme con información sobre los parámetros disponibles según normativas INVIMA?';
+        const phoneNumber = '573013516969';
+        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        
+        window.open(whatsappUrl, '_blank');
+    }
+
+    // Auto-ocultar tooltips después de unos segundos (UX mejorada)
+    document.addEventListener('DOMContentLoaded', function() {
+        // Toggle menú móvil - Compatible con Bootstrap
+        const toggler = document.querySelector('.navbar-toggler');
+        const collapse = document.getElementById('navbar-wd');
+        
+        if (toggler && collapse) {
+            toggler.addEventListener('click', function() {
+                // Toggle la clase 'show'
+                if (collapse.classList.contains('show')) {
+                    collapse.classList.remove('show');
+                } else {
+                    collapse.classList.add('show');
+                }
+            });
+
+            // Cerrar menú al hacer click en un enlace (solo móvil)
+            const navLinks = collapse.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth < 992) {
+                        collapse.classList.remove('show');
+                    }
+                });
+            });
+        }
+
+        // Mostrar tooltip de WhatsApp brevemente cuando carga la página (solo una vez)
+        if (!localStorage.getItem('whatsapp_tooltip_shown_alimentos')) {
+            setTimeout(() => {
+                showWhatsAppTooltip();
+                setTimeout(() => {
+                    hideWhatsAppTooltip();
+                    localStorage.setItem('whatsapp_tooltip_shown_alimentos', 'true');
+                }, 3000);
+            }, 2000);
+        }
+
+        // Animaciones al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        const elementsToAnimate = document.querySelectorAll('.fade-in');
+        elementsToAnimate.forEach(el => observer.observe(el));
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Efectos hover adicionales para las tarjetas de productos
+        const productCards = document.querySelectorAll('.product-category-card');
+        productCards.forEach((card, index) => {
+            card.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('.category-icon');
+                if (icon) {
+                    icon.style.transform = 'scale(1.1) rotate(5deg)';
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                const icon = this.querySelector('.category-icon');
+                if (icon) {
+                    icon.style.transform = 'scale(1) rotate(0deg)';
+                }
+            });
+        });
+
+        // Efectos hover para tarjetas de análisis
+        const analysisCards = document.querySelectorAll('.analysis-card');
+        analysisCards.forEach((card) => {
+            card.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('.analysis-icon');
+                if (icon) {
+                    icon.style.animation = 'iconPulse 0.6s ease-in-out';
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                const icon = this.querySelector('.analysis-icon');
+                if (icon) {
+                    icon.style.animation = '';
+                }
+            });
+        });
+
+        // Contador dinámico para estadísticas del hero
+        const statItems = document.querySelectorAll('.stat-item strong');
+        statItems.forEach(item => {
+            const text = item.textContent;
+            if (text.includes('5-8')) {
+                let counter = 0;
+                const interval = setInterval(() => {
+                    counter += 0.5;
+                    if (counter <= 8) {
+                        item.innerHTML = `<i class="fa fa-clock-o"></i> ${Math.floor(counter)}-8 días`;
+                    } else {
+                        clearInterval(interval);
+                        item.innerHTML = `<i class="fa fa-clock-o"></i> 5-8 días`;
+                    }
+                }, 100);
+            }
+        });
+    });
+
+    // Función adicional para resaltar especialidades
+    function highlightSpecialty(element) {
+        element.style.background = 'linear-gradient(135deg, #fff3e0, #ffcc02)';
+        element.style.transform = 'scale(1.02)';
+        
+        setTimeout(() => {
+            element.style.background = '';
+            element.style.transform = '';
+        }, 1000);
+    }
+
+    // CSS para efectos adicionales
+    const style = document.createElement('style');
+    style.textContent = `
+        @keyframes iconPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+        
+        .category-icon {
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .product-item strong {
+            color: #2E7D32;
+            font-weight: 600;
+        }
+        
+        .analysis-list li strong {
+            color: #1565C0;
+            font-weight: 600;
+        }
+        
+        .specialty-highlight {
+            animation: subtleGlow 4s ease-in-out infinite;
+        }
+        
+        @keyframes subtleGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(255,193,7,0.2); }
+            50% { box-shadow: 0 0 30px rgba(255,193,7,0.4); }
+        }
+    `;
+    document.head.appendChild(style);
+    </script>
+
+</body>
+</html>

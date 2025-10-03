@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Bio Control Care</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .chatbot-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .chatbot-header {
+            background: linear-gradient(135deg, #2D1B69, #42a5f5);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .chatbot-header h2 {
+            margin-bottom: 5px;
+            font-size: 1.5rem;
+        }
+
+        .chatbot-header p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background: #f8f9fa;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .message.user {
+            justify-content: flex-end;
+        }
+
+        .message-content {
+            max-width: 80%;
+            padding: 12px 16px;
+            border-radius: 18px;
+            word-wrap: break-word;
+        }
+
+        .message.bot .message-content {
+            background: white;
+            color: #333;
+            border: 1px solid #e0e0e0;
+            margin-left: 40px;
+            position: relative;
+        }
+
+        .message.user .message-content {
+            background: linear-gradient(135deg, #42a5f5, #2D1B69);
+            color: white;
+            margin-right: 40px;
+        }
+
+        .bot-avatar {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #2D1B69, #42a5f5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+            margin-right: 8px;
+            flex-shrink: 0;
+        }
+
+        .chat-input-container {
+            padding: 20px;
+            background: white;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .chat-input-wrapper {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .chat-input {
+            flex: 1;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 25px;
+            outline: none;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .chat-input:focus {
+            border-color: #42a5f5;
+        }
+
+        .send-button {
+            background: linear-gradient(135deg, #42a5f5, #2D1B69);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .send-button:hover {
+            transform: scale(1.05);
+        }
+
+        .quick-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .quick-option {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            color: #1976d2;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 1px solid #42a5f5;
+        }
+
+        .quick-option:hover {
+            background: linear-gradient(135deg, #42a5f5, #2D1B69);
+            color: white;
+            transform: translateY(-1px);
+        }
+
+        .typing-indicator {
+            display: none;
+            padding: 12px 16px;
+            background: white;
+            border-radius: 18px;
+            margin-left: 40px;
+            max-width: 80px;
+        }
+
+        .typing-dots {
+            display: flex;
+            gap: 4px;
+        }
+
+        .typing-dot {
+            width: 6px;
+            height: 6px;
+            background: #999;
+            border-radius: 50%;
+            animation: typing 1.4s infinite ease-in-out;
+        }
+
+        .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+
+        @keyframes typing {
+            0%, 80%, 100% { transform: scale(0.8); opacity: 0.5; }
+            40% { transform: scale(1); opacity: 1; }
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+            padding: 12px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #4CAF50;
+        }
+
+        .service-card {
+            background: #f0f7ff;
+            padding: 12px;
+            border-radius: 10px;
+            margin: 8px 0;
+            border-left: 4px solid #42a5f5;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .chatbot-container {
+                height: 90vh;
+            }
+            
+            .message-content {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <h2><i class='bx bx-support'></i> Asistente Virtual Bio Control Care</h2>
+            <p>Especialistas en análisis de aguas, alimentos y control de calidad</p>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                <div class="bot-avatar">BC</div>
+                <div class="message-content">
+                    ¡Hola! Soy el asistente virtual de Bio Control Care. 👋<br><br>
+                    Somos un laboratorio especializado certificado bajo Resolución 2625 de 2019.<br><br>
+                    ¿En qué puedo ayudarte hoy?
+                </div>
+            </div>
+        </div>
+
+        <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-dots">
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+            </div>
+        </div>
+
+        <div class="chat-input-container">
+            <div class="quick-options">
+                <button class="quick-option" onclick="sendQuickMessage('¿Qué servicios ofrecen?')">Servicios</button>
+                <button class="quick-option" onclick="sendQuickMessage('Precios de análisis de agua')">Precios</button>
+                <button class="quick-option" onclick="sendQuickMessage('¿Cómo contactarlos?')">Contacto</button>
+                <button class="quick-option" onclick="sendQuickMessage('Tiempo de entrega')">Tiempos</button>
+                <button class="quick-option" onclick="sendQuickMessage('Capacitaciones')">Cursos</button>
+            </div>
+            
+            <div class="chat-input-wrapper">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Escribe tu pregunta aquí..." onkeypress="handleKeyPress(event)">
+                <button class="send-button" onclick="sendMessage()">
+                    <i class='bx bx-send'></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Base de conocimientos de Bio Control Care
+        const knowledgeBase = {
+            servicios: {
+                keywords: ['servicios', 'análisis', 'qué hacen', 'especialidades', 'ofrecen'],
+                response: `<div class="service-card"><strong>🔬 Nuestros Servicios Especializados:</strong><br><br>
+                    <strong>• Análisis de Aguas:</strong><br>
+                    - Agua potable (consumo humano)<br>
+                    - Agua recreativa (piscinas)<br>
+                    - Agua industrial y de concesión<br><br>
+                    
+                    <strong>• Control de Calidad:</strong><br>
+                    - Alimentos y bebidas<br>
+                    - Estudios de vida útil<br>
+                    - Tablas nutricionales<br><br>
+                    
+                    <strong>• Servicios Adicionales:</strong><br>
+                    - Lavado de tanques<br>
+                    - Capacitaciones (BPM, manipulación)<br>
+                    - Trámites INVIMA<br><br>
+                    
+                    Estamos certificados bajo Resolución 2625 de 2019.</div>`
+            },
+            
+            precios: {
+                keywords: ['precio', 'costo', 'valor', 'cotización', 'cuánto cuesta', 'tarifas'],
+                response: `<div class="contact-info"><strong>💰 Información de Precios:</strong><br><br>
+                    Manejamos tarifas competitivas en el mercado, pero por políticas comerciales no publicamos precios en línea.<br><br>
+                    
+                    <strong>¿Por qué contactarnos directamente?</strong><br>
+                    • Precios personalizados según volumen<br>
+                    • Descuentos por frecuencia (mensual, trimestral)<br>
+                    • Paquetes especiales para empresas<br>
+                    • Análisis de necesidades específicas<br><br>
+                    
+                    <strong>Beneficios incluidos:</strong><br>
+                    ✅ Toma de muestra GRATUITA en Bucaramanga<br>
+                    ✅ Asesoría técnica incluida<br>
+                    ✅ Informes detallados<br>
+                    ✅ Validez oficial (Resolución 2625/2019)<br><br>
+                    
+                    <strong>Solicita tu cotización:</strong><br>
+                    📱 324 646 8535 - 301 351 6969<br>
+                    ✉️ biocontrol_care@yahoo.com<br>
+                    💬 <a href="https://wa.me/573013516969" target="_blank" style="color: #25D366;">WhatsApp directo</a></div>`
+            },
+
+            contacto: {
+                keywords: ['contacto', 'teléfono', 'dirección', 'ubicación', 'cómo contactar', 'llamar', 'whatsapp'],
+                response: `<div class="contact-info"><strong>📞 Información de Contacto:</strong><br><br>
+                    <strong>Teléfonos:</strong><br>
+                    📱 324 646 8535<br>
+                    📱 301 351 6969<br><br>
+                    
+                    <strong>Email:</strong><br>
+                    ✉️ biocontrol_care@yahoo.com<br><br>
+                    
+                    <strong>Dirección:</strong><br>
+                    📍 Carrera 9 N° 42-38 Oficina 602A<br>
+                    Bucaramanga, Colombia<br><br>
+                    
+                    <strong>Horarios:</strong><br>
+                    🕒 Lunes - Viernes: 8:00am - 5:00pm<br>
+                    🕒 Sábados: 8:00am - 12:00pm<br><br>
+                    
+                    <a href="https://wa.me/573013516969" target="_blank" style="color: #25D366; font-weight: bold;">💬 Contactar por WhatsApp</a></div>`
+            },
+
+            tiempos: {
+                keywords: ['tiempo', 'entrega', 'duración', 'cuánto demora', 'días', 'rapidez'],
+                response: `<div class="service-card"><strong>⏰ Tiempos de Entrega:</strong><br><br>
+                    <strong>Análisis Standard:</strong><br>
+                    • Agua potable: 8-10 días hábiles<br>
+                    • Piscinas: 8-10 días hábiles<br>
+                    • Alimentos: 5-8 días hábiles<br><br>
+                    
+                    <strong>Servicio Express:</strong><br>
+                    • Disponible en 5 días (+$30.000)<br><br>
+                    
+                    <strong>Servicios Especiales:</strong><br>
+                    • Vida útil: 2-12 meses (tiempo real)<br>
+                    • Tablas nutricionales: 7-15 días<br>
+                    • Lavado de tanques: Mismo día<br><br>
+                    
+                    Los tiempos pueden variar según la complejidad del análisis.</div>`
+            },
+
+            capacitaciones: {
+                keywords: ['capacitación', 'cursos', 'formación', 'entrenamiento', 'bpm', 'manipulación', 'piscinas'],
+                response: `<div class="service-card"><strong>🎓 Nuestras Capacitaciones:</strong><br><br>
+                    <strong>Cursos Disponibles:</strong><br>
+                    • Manipulación de alimentos y BPM<br>
+                    • Manejo y tratamiento de piscinas<br>
+                    • Seguridad industrial y salud ocupacional<br><br>
+                    
+                    <strong>Modalidades:</strong><br>
+                    • Presencial<br>
+                    • Virtual<br>
+                    • Mixta<br><br>
+                    
+                    <strong>Incluye:</strong><br>
+                    • Material didáctico<br>
+                    • Certificado oficial<br>
+                    • Seguimiento personalizado<br><br>
+                    
+                    <strong>Precio:</strong> Desde $200.000 por persona<br>
+                    (Descuentos para grupos)<br><br>
+                    
+                    📞 Contacta para más información: 324 646 8535</div>`
+            },
+
+            certificacion: {
+                keywords: ['certificación', 'resolución', 'validez', 'oficial', 'acreditación'],
+                response: `<div class="contact-info"><strong>🏆 Nuestra Certificación:</strong><br><br>
+                    Estamos oficialmente inscritos en la <strong>Resolución 2625 de 2019</strong>, que nos autoriza para realizar análisis fisicoquímicos y microbiológicos de agua para consumo humano.<br><br>
+                    
+                    Esto garantiza:<br>
+                    ✅ Validez oficial de nuestros informes<br>
+                    ✅ Cumplimiento normativo<br>
+                    ✅ Trazabilidad completa<br>
+                    ✅ Metodologías estandarizadas<br><br>
+                    
+                    Nuestros resultados tienen validez ante entidades gubernamentales y organismos de control.</div>`
+            },
+
+            ubicacion: {
+                keywords: ['dónde están', 'ubicados', 'dirección', 'llegar', 'mapa'],
+                response: `<div class="contact-info"><strong>📍 Nuestra Ubicación:</strong><br><br>
+                    <strong>Dirección:</strong><br>
+                    Carrera 9 N° 42-38 Oficina 602A<br>
+                    Bucaramanga, Santander, Colombia<br><br>
+                    
+                    <strong>Zona:</strong><br>
+                    Centro de Bucaramanga<br><br>
+                    
+                    <strong>Cobertura de Servicio:</strong><br>
+                    • Bucaramanga: Toma gratuita<br>
+                    • Área Metropolitana: +$25.000<br>
+                    • Otros municipios Santander: +$50.000<br>
+                    • Fuera de Santander: +$100.000<br><br>
+                    
+                    Para ubicación exacta en mapa, visita nuestro sitio web.</div>`
+            },
+
+            pago: {
+                keywords: ['pago', 'forma de pago', 'cómo pagar', 'cuenta', 'transferencia', 'bancolombia'],
+                response: `<div class="contact-info"><strong>💳 Formas de Pago:</strong><br><br>
+                    <strong>Cuenta Bancolombia:</strong><br>
+                    BIOCONTROLCARE SAS<br>
+                    No. 078-655752-91<br><br>
+                    
+                    <strong>Nequi:</strong><br>
+                    FREDDY BLANCO<br>
+                    No. 3013516969<br><br>
+                    
+                    <strong>Condiciones:</strong><br>
+                    • Factura de contado<br>
+                    • Todos los valores sujetos a IVA<br>
+                    • Enviar comprobante a biocontrol_care@yahoo.com<br><br>
+                    
+                    Para contratos mensuales, los informes se entregan una vez cancelada la totalidad.</div>`
+            }
+        };
+
+        function findBestMatch(userInput) {
+            const input = userInput.toLowerCase();
+            let bestMatch = null;
+            let maxMatches = 0;
+
+            for (const [category, data] of Object.entries(knowledgeBase)) {
+                let matches = 0;
+                for (const keyword of data.keywords) {
+                    if (input.includes(keyword.toLowerCase())) {
+                        matches++;
+                    }
+                }
+                if (matches > maxMatches) {
+                    maxMatches = matches;
+                    bestMatch = data;
+                }
+            }
+
+            if (maxMatches > 0) {
+                return bestMatch.response;
+            }
+
+            // Respuesta por defecto
+            return `<div class="service-card">
+                <strong>🤔 No encontré información específica sobre esa consulta.</strong><br><br>
+                
+                Te puedo ayudar con información sobre:<br>
+                • Servicios y análisis<br>
+                • Precios y cotizaciones<br>
+                • Información de contacto<br>
+                • Tiempos de entrega<br>
+                • Capacitaciones<br><br>
+                
+                Para consultas específicas, contacta directamente:<br>
+                📱 <strong>324 646 8535</strong><br>
+                📱 <strong>301 351 6969</strong><br>
+                ✉️ <strong>biocontrol_care@yahoo.com</strong>
+            </div>`;
+        }
+
+        function addMessage(content, isUser = false) {
+            const messagesContainer = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${isUser ? 'user' : 'bot'}`;
+            
+            if (!isUser) {
+                messageDiv.innerHTML = `
+                    <div class="bot-avatar">BC</div>
+                    <div class="message-content">${content}</div>
+                `;
+            } else {
+                messageDiv.innerHTML = `
+                    <div class="message-content">${content}</div>
+                `;
+            }
+            
+            messagesContainer.appendChild(messageDiv);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function showTypingIndicator() {
+            document.getElementById('typingIndicator').style.display = 'block';
+            const messagesContainer = document.getElementById('chatMessages');
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function hideTypingIndicator() {
+            document.getElementById('typingIndicator').style.display = 'none';
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            // Agregar mensaje del usuario
+            addMessage(message, true);
+            input.value = '';
+            
+            // Mostrar indicador de escritura
+            showTypingIndicator();
+            
+            // Simular tiempo de respuesta
+            setTimeout(() => {
+                hideTypingIndicator();
+                const response = findBestMatch(message);
+                addMessage(response);
+            }, 1000 + Math.random() * 1500);
+        }
+
+        function sendQuickMessage(message) {
+            document.getElementById('chatInput').value = message;
+            sendMessage();
+        }
+
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        // Mensajes de bienvenida adicionales
+        setTimeout(() => {
+            addMessage(`Si necesitas una cotización rápida, puedes usar los botones de abajo o contactarnos directamente:<br><br>
+                📱 <strong>WhatsApp: 301 351 6969</strong><br>
+                ☎️ <strong>Teléfono: 324 646 8535</strong>`);
+        }, 3000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ 
+    <title>Análisis de Agua Potable Certificado - Bio Control Care</title>  
+    <meta name="keywords" content="análisis agua potable Bucaramanga, laboratorio certificado minsalud, agua consumo humano, resolución 01598 2025">
+    <meta name="description" content="Análisis de agua potable certificado por Minsalud. Laboratorio #202 autorizado por Resolución 01598/2025. Análisis físicos, químicos y microbiológicos en Bucaramanga.">
+    <meta name="robots" content="index, all, follow">
+    <meta name="author" content="Bio Control Care">
+
+    <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="../../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../css/style.css">    
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="stylesheet" href="../../css/custom.css">
+    <link rel="stylesheet" href="../../plugin/components/Font Awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../../plugin/whatsapp-chat-support.css">
+    
+    <style>
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #2D1B69 0%, #42a5f5 100%);
+            color: white;
+            padding: 120px 0 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="40" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="40" cy="80" r="1" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .certification-badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.3);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+            animation: glow 2s ease-in-out infinite alternate;
+            font-size: 0.95rem;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 20px rgba(255,255,255,0.3); }
+            to { box-shadow: 0 0 30px rgba(255,255,255,0.5); }
+        }
+        
+        .hero-title {
+            font-size: 3.2rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: 35px;
+            flex-wrap: wrap;
+            margin-bottom: 25px;
+        }
+        
+        .stat-item {
+            text-align: left;
+        }
+        
+        .stat-item strong {
+            display: block;
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+        
+        .stat-item span {
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+        
+        .hero-image-container {
+            position: relative;
+        }
+        
+        .hero-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .certification-floating-card {
+            position: absolute;
+            bottom: -30px;
+            right: -20px;
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+            max-width: 320px;
+            animation: floatCard 3s ease-in-out infinite;
+        }
+        
+        @keyframes floatCard {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .cert-header {
+            background: linear-gradient(135deg, #1565c0, #1976d2);
+            color: white;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .cert-header .lab-number {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .cert-header .resolution {
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+        
+        .cert-data {
+            color: #333;
+        }
+        
+        .cert-data-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .cert-data-item i {
+            color: #1976d2;
+            font-size: 1rem;
+        }
+        
+        .cert-data-item strong {
+            color: #1976d2;
+            min-width: 50px;
+        }
+        
+        .piccap-badge {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            color: #2E7D32;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        
+        .piccap-badge i {
+            color: #4CAF50;
+            margin-right: 5px;
+        }
+        
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .floating-element {
+            position: absolute;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .floating-element:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+        
+        .floating-element:nth-child(2) {
+            width: 120px;
+            height: 120px;
+            top: 60%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+        
+        .floating-element:nth-child(3) {
+            width: 60px;
+            height: 60px;
+            bottom: 20%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #2D1B69;
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        .parameters-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .parameter-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .parameter-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.5s;
+        }
+        
+        .parameter-card:hover::before {
+            left: 100%;
+        }
+        
+        .parameter-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+        
+        .parameter-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #42a5f5, #1976d2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+            color: white;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .parameter-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2D1B69;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .parameter-list {
+            list-style: none;
+            padding: 0;
+            position: relative;
+            z-index: 2;
+            text-align: left;
+        }
+        
+        .parameter-list li {
+            padding: 8px 0;
+            color: #666;
+            position: relative;
+            padding-left: 30px;
+            transition: color 0.3s ease;
+        }
+        
+        .parameter-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #2D1B69 0%, #42a5f5 100%);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="grad"><stop offset="0%" stop-color="rgba(255,255,255,0.1)"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs><circle cx="50" cy="50" r="50" fill="url(%23grad)"/></svg>');
+            animation: pulse 4s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 0.1; transform: scale(1.1); }
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cta-title {
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+        
+        .cta-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn-custom {
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+        
+        .btn-primary-custom {
+            background: #25D366;
+            color: white;
+            border: 2px solid #25D366;
+        }
+        
+        .btn-primary-custom:hover {
+            background: #20b358;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+        }
+        
+        .btn-secondary-custom {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-secondary-custom:hover {
+            background: white;
+            color: #2D1B69;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+        }
+        
+        /* Breadcrumb */
+        .breadcrumb-section {
+            background: #f8f9fa;
+            padding: 20px 0;
+        }
+
+        .breadcrumb {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .breadcrumb-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+            content: '/';
+            margin-right: 10px;
+            color: #999;
+        }
+
+        .breadcrumb-item a {
+            color: #42a5f5;
+            text-decoration: none;
+        }
+
+        .breadcrumb-item a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .certification-floating-card {
+                position: static;
+                margin-top: 30px;
+                max-width: 100%;
+            }
+            
+            .hero-stats {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 80px 0 60px 0;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .cta-title {
+                font-size: 2.2rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Start header -->
+    <header class="top-header">
+        <nav class="navbar header-nav navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="../../index.html"><img src="../../images/biones.png" alt="Bio Control Care"></a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-wd" aria-controls="navbar-wd" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbar-wd">
+                    <ul class="navbar-nav">
+                        <li><a class="nav-link" href="../../index.html">Inicio</a></li>
+                        <li><a class="nav-link" href="../../nosotros.html">Nosotros</a></li>
+                        <li><a class="nav-link active" href="../../servicios.html">Servicios</a></li>
+                        <li><a class="nav-link" href="../../contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- End header -->
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../../index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="../../servicios.html">Servicios</a></li>
+                    <li class="breadcrumb-item active">Análisis de Agua Potable</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="hero-content fade-in">
+                        <div class="certification-badge">
+                            <i class="fa fa-certificate"></i> 
+                            LABORATORIO #202 AUTORIZADO MINSALUD
+                        </div>
+                        
+                        <h1 class="hero-title">Análisis de Agua Potable Certificado</h1>
+                        
+                        <p class="hero-subtitle">
+                            Laboratorio oficialmente autorizado por el Ministerio de Salud y Protección Social 
+                            para análisis físicos, químicos y microbiológicos de agua para consumo humano.
+                        </p>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <strong><i class="fa fa-clock-o"></i> 8-10 días</strong>
+                                <span>Tiempo de entrega</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong><i class="fa fa-check-circle"></i> 15+ años</strong>
+                                <span>Experiencia comprobada</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong><i class="fa fa-gift"></i> Toma gratuita</strong>
+                                <span>En Bucaramanga</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="hero-image-container">
+<div class="hero-image">
+    <img src="../../images/agua-potable.webp" 
+         alt="Laboratorio oficialmente autorizado por el Ministerio de Salud y Protección Social">
+</div>
+                        
+                        <div class="certification-floating-card">
+                            <div class="cert-header">
+                                <div class="lab-number">Laboratorio #202</div>
+                                <div class="resolution">Resolución 01598/2025</div>
+                            </div>
+                            
+                            <div class="cert-data">
+                                <div class="cert-data-item">
+                                    <i class="fa fa-building"></i>
+                                    <strong>NIT:</strong>
+                                    <span>900829632-9</span>
+                                </div>
+                                <div class="cert-data-item">
+                                    <i class="fa fa-flask"></i>
+                                    <strong>Tipo:</strong>
+                                    <span>Físicos, Químicos, Microbiológicos</span>
+                                </div>
+                                <div class="cert-data-item">
+                                    <i class="fa fa-map-marker"></i>
+                                    <strong>Sede:</strong>
+                                    <span>Carrera 9 #42-38, Bucaramanga</span>
+                                </div>
+                            </div>
+                            
+                            <div class="piccap-badge">
+                                <i class="fa fa-star"></i>
+                                Participación PICCAP - Control de Calidad Nacional
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parameters Section -->
+    <style>
+        .parameters-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 80px 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #2D1B69;
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -15px;
+        }
+        
+        .col-lg-4 {
+            flex: 0 0 33.333333%;
+            max-width: 33.333333%;
+            padding: 0 15px;
+            margin-bottom: 30px;
+        }
+        
+        .parameter-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            border: 3px solid transparent;
+            cursor: pointer;
+        }
+        
+        /* Efecto shimmer mejorado */
+        .parameter-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(66, 165, 245, 0.2), transparent);
+            transition: left 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            z-index: 1;
+        }
+        
+        .parameter-card:hover::before {
+            left: 100%;
+        }
+        
+        /* Efecto hover mejorado */
+        .parameter-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.2);
+            border-color: #42a5f5;
+        }
+        
+        /* Pulse en el ícono */
+        .parameter-card:hover .parameter-icon {
+            animation: iconPulse 0.6s ease-in-out;
+        }
+        
+        @keyframes iconPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .parameter-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, #42a5f5, #1976d2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2.5rem;
+            color: white;
+            position: relative;
+            z-index: 2;
+            transition: all 0.3s ease;
+        }
+        
+        /* Iconos específicos por categoría */
+        .icon-fisicos {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+        }
+        
+        .icon-quimicos {
+            background: linear-gradient(135deg, #FF9800, #F57C00);
+        }
+        
+        .icon-microbiologicos {
+            background: linear-gradient(135deg, #9C27B0, #7B1FA2);
+        }
+        
+        .parameter-title {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #2D1B69;
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 2;
+            transition: color 0.3s ease;
+        }
+        
+        .parameter-card:hover .parameter-title {
+            color: #42a5f5;
+        }
+        
+        .parameter-list {
+            list-style: none;
+            padding: 0;
+            position: relative;
+            z-index: 2;
+            text-align: left;
+        }
+        
+        .parameter-list li {
+            padding: 12px 0;
+            color: #666;
+            position: relative;
+            padding-left: 35px;
+            transition: all 0.3s ease;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        
+        .parameter-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+        }
+        
+        .parameter-card:hover .parameter-list li {
+            color: #333;
+            transform: translateX(5px);
+        }
+        
+        .parameter-card:hover .parameter-list li::before {
+            color: #42a5f5;
+            transform: scale(1.2);
+        }
+        
+        /* Animación de entrada escalonada */
+        .parameter-card {
+            opacity: 0;
+            transform: translateY(50px);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+        
+        .parameter-card:nth-child(1) { animation-delay: 0.1s; }
+        .parameter-card:nth-child(2) { animation-delay: 0.2s; }
+        .parameter-card:nth-child(3) { animation-delay: 0.3s; }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Badge especial */
+        .specialist-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, #FF6B6B, #FF5252);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            z-index: 3;
+            opacity: 0;
+            transform: scale(0);
+            transition: all 0.3s ease;
+        }
+        
+        .parameter-card:hover .specialist-badge {
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .col-lg-4 {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            
+            .parameter-card {
+                margin-bottom: 25px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .parameter-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 2rem;
+            }
+            
+            .parameter-card {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Parameters Section -->
+    <section class="parameters-section">
+        <div class="container">
+            <h2 class="section-title">Parámetros Que Analizamos</h2>
+            <p class="section-subtitle">
+                Realizamos análisis completos siguiendo la normativa nacional vigente para garantizar 
+                la calidad y seguridad del agua para consumo humano.
+            </p>
+            
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="parameter-card">
+                        <div class="specialist-badge">Especialistas</div>
+                        <div class="parameter-icon icon-fisicos">
+                            <i class="fa fa-eye"></i>
+                        </div>
+                        <h3 class="parameter-title">Parámetros Físicos</h3>
+                        <ul class="parameter-list">
+                            <li><strong>Color:</strong> Aparente y real</li>
+                            <li><strong>Turbiedad:</strong> Claridad del agua</li>
+                            <li><strong>Sólidos:</strong> Totales y suspendidos</li>
+                            <li><strong>Conductividad:</strong> Eléctrica</li>
+                            <li><strong>Temperatura:</strong> Control térmico</li>
+                            <li><strong>Propiedades:</strong> Olor y sabor</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="parameter-card">
+                        <div class="specialist-badge">Certificado</div>
+                        <div class="parameter-icon icon-quimicos">
+                            <i class="fa fa-flask"></i>
+                        </div>
+                        <h3 class="parameter-title">Parámetros Químicos</h3>
+                        <ul class="parameter-list">
+                            <li><strong>pH y acidez:</strong> Balance químico</li>
+                            <li><strong>Cloro:</strong> Libre, combinado y total</li>
+                            <li><strong>Dureza:</strong> Total, cálcica y magnésica</li>
+                            <li><strong>Alcalinidad:</strong> Total</li>
+                            <li><strong>Aniones:</strong> Cloruros y sulfatos</li>
+                            <li><strong>Compuestos nitrogenados:</strong> Nitratos y nitritos</li>
+                            <li><strong>Metales:</strong> Hierro, aluminio residual</li>
+                            <li><strong>Metales pesados:</strong> Pb, Cd, Hg, As</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="parameter-card">
+                        <div class="specialist-badge">Seguridad</div>
+                        <div class="parameter-icon icon-microbiologicos">
+                            <i class="fa fa-stethoscope"></i>
+                        </div>
+                        <h3 class="parameter-title">Parámetros Microbiológicos</h3>
+                        <ul class="parameter-list">
+                            <li><strong>Coliformes totales:</strong> Indicadores</li>
+                            <li><strong>Escherichia coli:</strong> Patógeno específico</li>
+                            <li><strong>Bacterias mesófilas:</strong> Aerobias</li>
+                            <li><strong>Pseudomona aeruginosa:</strong> Especializado*</li>
+                            <li><strong>Patógenos:</strong> Análisis específicos</li>
+                        </ul>
+                        <small style="color: #888; font-style: italic; margin-top: 15px; display: block;">
+                            *Parámetro especializado según requerimiento
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    <!-- Additional Services -->
+    <style>
+        .additional-services-section {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .additional-services-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(66,165,245,0.1)"/><circle cx="80" cy="40" r="1" fill="rgba(66,165,245,0.08)"/><circle cx="40" cy="80" r="1.5" fill="rgba(66,165,245,0.06)"/></svg>');
+            opacity: 0.7;
+            animation: floatPattern 20s linear infinite;
+        }
+        
+        @keyframes floatPattern {
+            0% { transform: translateX(-100px); }
+            100% { transform: translateX(100px); }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .services-container {
+            background: white;
+            padding: 60px 50px;
+            border-radius: 25px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .services-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(66,165,245,0.05) 0%, transparent 70%);
+            animation: rotate 30s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 3;
+        }
+        
+        .section-title {
+            color: #2D1B69;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(135deg, #42a5f5, #2D1B69);
+            border-radius: 2px;
+            animation: expandLine 1s ease-out 0.5s both;
+        }
+        
+        @keyframes expandLine {
+            0% { width: 0; }
+            100% { width: 80px; }
+        }
+        
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -15px;
+            position: relative;
+            z-index: 3;
+        }
+        
+        .col-lg-6 {
+            flex: 0 0 50%;
+            max-width: 50%;
+            padding: 0 15px;
+            margin-bottom: 30px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            padding: 35px 30px;
+            border-left: 5px solid #42a5f5;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            height: 100%;
+        }
+        
+        /* Efecto de brillo diagonal */
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(66,165,245,0.1), transparent);
+            transform: rotate(-45deg);
+            transition: all 0.6s ease;
+            opacity: 0;
+        }
+        
+        .service-card:hover::before {
+            opacity: 1;
+            transform: rotate(-45deg) translate(50%, 50%);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(66,165,245,0.2);
+            border-left-color: #2D1B69;
+            border-left-width: 6px;
+        }
+        
+        .service-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #42a5f5, #1976d2);
+            border-radius: 50%;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            color: white;
+            position: relative;
+            z-index: 2;
+            transition: all 0.3s ease;
+        }
+        
+        /* Animación del icono al hover */
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, #2D1B69, #42a5f5);
+            transform: rotate(360deg) scale(1.1);
+        }
+        
+        .service-title {
+            color: #1976d2;
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 2;
+            transition: color 0.3s ease;
+        }
+        
+        .service-card:hover .service-title {
+            color: #2D1B69;
+        }
+        
+        .service-description {
+            color: #666;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin: 0;
+            position: relative;
+            z-index: 2;
+            transition: color 0.3s ease;
+        }
+        
+        .service-card:hover .service-description {
+            color: #333;
+        }
+        
+        /* Diferentes colores de borde para variedad */
+        .service-card:nth-child(1) { border-left-color: #42a5f5; }
+        .service-card:nth-child(2) { border-left-color: #4CAF50; }
+        .service-card:nth-child(3) { border-left-color: #FF9800; }
+        .service-card:nth-child(4) { border-left-color: #9C27B0; }
+        
+        /* Iconos específicos con colores únicos */
+        .icon-concesion {
+            background: linear-gradient(135deg, #42a5f5, #1976d2);
+        }
+        
+        .icon-industrial {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+        }
+        
+        .icon-vertimientos {
+            background: linear-gradient(135deg, #FF9800, #F57C00);
+        }
+        
+        .icon-asesoria {
+            background: linear-gradient(135deg, #9C27B0, #7B1FA2);
+        }
+        
+        /* Sección final destacada */
+        .highlight-section {
+            background: linear-gradient(135deg, #e8f4fd, #cce7ff);
+            border-radius: 20px;
+            padding: 35px;
+            text-align: center;
+            margin-top: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .highlight-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+        
+        .highlight-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .highlight-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            border-radius: 50%;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            color: white;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .highlight-text {
+            color: #1976d2;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin: 0;
+            line-height: 1.5;
+        }
+        
+        .highlight-text strong {
+            color: #2D1B69;
+        }
+        
+        /* Animaciones de entrada */
+        .service-card {
+            opacity: 0;
+            transform: translateY(50px);
+            animation: slideInUp 0.6s ease forwards;
+        }
+        
+        .service-card:nth-child(1) { animation-delay: 0.1s; }
+        .service-card:nth-child(2) { animation-delay: 0.2s; }
+        .service-card:nth-child(3) { animation-delay: 0.3s; }
+        .service-card:nth-child(4) { animation-delay: 0.4s; }
+        
+        @keyframes slideInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .col-lg-6 {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            
+            .services-container {
+                padding: 40px 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .services-container {
+                padding: 30px 20px;
+            }
+            
+            .service-card {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Additional Services Section -->
+    <section class="additional-services-section">
+        <div class="container">
+            <div class="services-container">
+                <div class="section-header">
+                    <h3 class="section-title">
+                        <i class="fa fa-plus-circle"></i> Servicios Especializados Adicionales
+                    </h3>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-concesion">
+                                <i class="fa fa-tint"></i>
+                            </div>
+                            <h5 class="service-title">Concesión de Aguas</h5>
+                            <p class="service-description">
+                                Análisis específicos para trámites de concesión ante autoridades ambientales. 
+                                Caracterización completa según normativa vigente.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-industrial">
+                                <i class="fa fa-industry"></i>
+                            </div>
+                            <h5 class="service-title">Aguas Industriales</h5>
+                            <p class="service-description">
+                                Control de calidad en procesos productivos, sistemas de tratamiento 
+                                y monitoreo de parámetros críticos.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-vertimientos">
+                                <i class="fa fa-recycle"></i>
+                            </div>
+                            <h5 class="service-title">Afluentes y Vertimientos</h5>
+                            <p class="service-description">
+                                Análisis de aguas residuales para cumplimiento ambiental y 
+                                caracterización de vertimientos industriales.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="service-card">
+                            <div class="service-icon icon-asesoria">
+                                <i class="fa fa-user"></i>
+                            </div>
+                            <h5 class="service-title">Asesoría Técnica Especializada</h5>
+                            <p class="service-description">
+                                Acompañamiento en cumplimiento normativo, mejoras de calidad 
+                                e interpretación de resultados analíticos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="highlight-section">
+                    <div class="highlight-content">
+                        <div class="highlight-icon">
+                            <i class="fa fa-gift"></i>
+                        </div>
+                        <p class="highlight-text">
+                            <strong>Servicios incluidos:</strong> Toma de muestra gratuita en Bucaramanga, 
+                            programación flexible, notificación inmediata de anormalidades y asesoría técnica post-entrega.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2 class="cta-title">¿Necesita Análisis de Agua Potable Certificado?</h2>
+                <p class="cta-subtitle">
+                    Somos el laboratorio #202 autorizado oficialmente por el Ministerio de Salud y Protección Social. 
+                    Obtenga su cotización personalizada y asegure la calidad del agua que consume.
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito cotización para análisis de agua potable certificado. ¿Podrían ayudarme con información detallada?" 
+                       class="btn-custom btn-primary-custom" target="_blank">
+                        <i class="fa fa-whatsapp"></i>
+                        Cotizar por WhatsApp
+                    </a>
+                    
+                    <a href="../../contacto.html" class="btn-custom btn-secondary-custom">
+                        <i class="fa fa-file-text"></i>
+                        Formulario de Cotización
+                    </a>
+                    
+                    <a href="tel:3246468535" class="btn-custom btn-secondary-custom">
+                        <i class="fa fa-phone"></i>
+                        Llamar Ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start Footer -->
+    <footer class="footer-box">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p class="footer-company-name">All Rights Reserved. &copy; 2025 <a href="../../index.html">Bio Control Care</a> | Certificado Resolución 01598 de 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <a href="#" id="scroll-to-top" class="new-btn-d br-2"><i class="fa fa-angle-up"></i></a>
+
+<!-- Botones Flotantes Mejorados -->
+<div id="floating-buttons">
+    <!-- Botón WhatsApp Mejorado -->
+    <div id="whatsapp-float" style="position: fixed; right: 30px; bottom: 30px; z-index: 1000;">
+        <div class="whatsapp-tooltip" style="position: absolute; right: 80px; top: 50%; transform: translateY(-50%); background: #128C7E; color: white; padding: 12px 18px; border-radius: 20px; font-size: 14px; font-weight: bold; white-space: nowrap; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3); opacity: 0; visibility: hidden; transition: all 0.3s ease; pointer-events: none;">
+            ¡Hola! ¿En qué te podemos ayudar?
+            <div style="position: absolute; right: -8px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 8px solid #128C7E; border-top: 8px solid transparent; border-bottom: 8px solid transparent;"></div>
+        </div>
+        
+        <div onclick="openWhatsAppWithMessage()" style="background: linear-gradient(135deg, #25D366, #128C7E); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4); cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;" 
+             onmouseover="showWhatsAppTooltip()" onmouseout="hideWhatsAppTooltip()">
+            
+            <!-- Efecto de pulse -->
+            <div style="position: absolute; width: 100%; height: 100%; border-radius: 50%; background: rgba(37, 211, 102, 0.3); animation: whatsappPulse 2s infinite;"></div>
+            
+            <i class="fa fa-whatsapp" style="color: white; font-size: 1.8rem; position: relative; z-index: 2;"></i>
+        </div>
+    </div>
+</div>
+
+<!-- CSS y JavaScript para los botones flotantes -->
+<style>
+@keyframes whatsappPulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.7;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Efectos hover mejorados */
+#whatsapp-float div:first-child:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #whatsapp-float {
+        right: 20px;
+        bottom: 20px;
+    }
+}
+
+/* Animación de entrada */
+#floating-buttons > div {
+    animation: slideInRight 0.5s ease-out;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+</style>
+
+<script src="../../plugin/components/jQuery/jquery-1.11.3.min.js"></script>
+<script src="../../plugin/components/moment/moment.min.js"></script>
+<script src="../../plugin/components/moment/moment-timezone-with-data.min.js"></script>
+<script src="../../plugin/whatsapp-chat-support.js"></script>
+<script>
+    $('#button-w').whatsappChatSupport({
+        defaultMsg: '',
+    });
+</script>
+
+<script src="../../js/jquery.min.js"></script>
+<script src="../../js/popper.min.js"></script>
+<script src="../../js/bootstrap.min.js"></script>
+<script src="../../js/jquery.magnific-popup.min.js"></script>
+<script src="../../js/jquery.pogo-slider.min.js"></script> 
+<script src="../../js/slider-index.js"></script>
+<script src="../../js/smoothscroll.js"></script>
+<script src="../../js/TweenMax.min.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/owl.carousel.min.js"></script>
+<script src="../../js/isotope.min.js"></script>  
+<script src="../../js/images-loded.min.js"></script>  
+<script src="../../js/custom.js"></script>
+
+<!-- Chatbot Widget -->
+<script src="../../js/chatbot-widget.js"></script>
+
+
+
+
+<!-- Services Navigation Widget - Versión Inferior -->
+<!-- Reemplazar el CSS anterior con este -->
+
+<style>
+/* Services Navigation Widget - Posición Inferior */
+.services-nav-widget {
+    position: fixed;
+    left: -280px;
+    bottom: 80px; /* Arriba de la flecha scroll-to-top */
+    width: 300px;
+    background: white;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -10px 40px rgba(0,0,0,0.15);
+    z-index: 999;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-left: 5px solid #42a5f5;
+}
+
+.services-nav-widget.open {
+    left: 0;
+}
+
+.services-nav-toggle {
+    position: absolute;
+    right: -50px;
+    top: 20px; /* Ajustado para posición inferior */
+    width: 50px;
+    height: 80px;
+    background: linear-gradient(135deg, #42a5f5, #2D1B69);
+    border-radius: 15px 15px 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: white;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 -5px 15px rgba(66,165,245,0.3);
+}
+
+.services-nav-toggle:hover {
+    background: linear-gradient(135deg, #2D1B69, #42a5f5);
+    transform: scale(1.05);
+    box-shadow: 0 -8px 25px rgba(66,165,245,0.4);
+}
+
+.services-nav-toggle i {
+    transition: transform 0.3s ease;
+}
+
+.services-nav-widget.open .services-nav-toggle i {
+    transform: rotate(180deg);
+}
+
+.services-nav-header {
+    background: linear-gradient(135deg, #42a5f5, #2D1B69);
+    color: white;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.services-nav-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="40" r="1" fill="rgba(255,255,255,0.08)"/><circle cx="40" cy="80" r="1.5" fill="rgba(255,255,255,0.06)"/></svg>');
+    animation: floatPattern 15s linear infinite;
+}
+
+@keyframes floatPattern {
+    0% { transform: translateX(-50px); }
+    100% { transform: translateX(50px); }
+}
+
+.services-nav-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.services-nav-subtitle {
+    font-size: 0.8rem;
+    opacity: 0.9;
+    margin: 5px 0 0 0;
+    position: relative;
+    z-index: 2;
+}
+
+.services-nav-content {
+    padding: 15px 0;
+    max-height: 300px; /* Reducido para posición inferior */
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #42a5f5 #f0f0f0;
+}
+
+.services-nav-content::-webkit-scrollbar {
+    width: 4px;
+}
+
+.services-nav-content::-webkit-scrollbar-track {
+    background: #f0f0f0;
+}
+
+.services-nav-content::-webkit-scrollbar-thumb {
+    background: #42a5f5;
+    border-radius: 2px;
+}
+
+.service-nav-item {
+    display: block;
+    text-decoration: none;
+    padding: 10px 20px; /* Reducido para compactar */
+    color: #333;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-nav-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(66,165,245,0.1), transparent);
+    transition: width 0.3s ease;
+}
+
+.service-nav-item:hover::before {
+    width: 100%;
+}
+
+.service-nav-item:hover {
+    background: rgba(66,165,245,0.05);
+    border-left-color: #42a5f5;
+    color: #2D1B69;
+    text-decoration: none;
+    transform: translateX(5px);
+}
+
+.service-nav-item.active {
+    background: linear-gradient(90deg, rgba(66,165,245,0.15), rgba(66,165,245,0.05));
+    border-left-color: #2D1B69;
+    color: #2D1B69;
+    font-weight: 600;
+}
+
+.service-nav-item.active::after {
+    content: '';
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background: #4CAF50;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; transform: translateY(-50%) scale(1); }
+    50% { opacity: 0.7; transform: translateY(-50%) scale(1.2); }
+}
+
+.service-nav-icon {
+    display: inline-block;
+    width: 18px; /* Más pequeño */
+    margin-right: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #42a5f5;
+    transition: all 0.3s ease;
+}
+
+.service-nav-item:hover .service-nav-icon {
+    color: #2D1B69;
+    transform: scale(1.1);
+}
+
+.service-nav-item.active .service-nav-icon {
+    color: #2D1B69;
+}
+
+.service-nav-text {
+    font-size: 0.85rem; /* Más pequeño */
+    line-height: 1.3;
+}
+
+.services-nav-footer {
+    padding: 12px 20px; /* Reducido */
+    background: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+    text-align: center;
+}
+
+.nav-cta-button {
+    background: linear-gradient(135deg, #25D366, #20b358);
+    color: white;
+    padding: 6px 12px; /* Más compacto */
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-cta-button:hover {
+    background: linear-gradient(135deg, #20b358, #1a9648);
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37,211,102,0.3);
+}
+
+/* Responsive - Móvil */
+@media (max-width: 768px) {
+    .services-nav-widget {
+        width: 260px; /* Más estrecho en móvil */
+        left: -240px;
+        bottom: 70px; /* Más cerca del botón de scroll */
+    }
+    
+    .services-nav-toggle {
+        right: -40px;
+        width: 40px;
+        height: 60px;
+        font-size: 1rem;
+    }
+    
+    .services-nav-content {
+        max-height: 250px; /* Aún más compacto en móvil */
+    }
+    
+    .service-nav-item {
+        padding: 8px 15px; /* Más compacto */
+    }
+    
+    .service-nav-text {
+        font-size: 0.8rem;
+    }
+}
+
+/* Auto-hide cuando se hace scroll hacia abajo */
+.services-nav-widget.scroll-hidden {
+    transform: translateY(100px);
+    opacity: 0.3;
+}
+
+/* Animación de entrada más suave */
+.services-nav-widget {
+    animation: slideInFromBottom 0.6s ease-out;
+}
+
+@keyframes slideInFromBottom {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+</style>
+
+<!-- Widget HTML (igual pero con ajustes menores) -->
+<div id="servicesNavWidget" class="services-nav-widget">
+    <!-- Toggle Button -->
+    <div class="services-nav-toggle" onclick="toggleServicesNav()">
+        <i class="fa fa-chevron-right"></i>
+    </div>
+    
+    <!-- Header -->
+    <div class="services-nav-header">
+        <h4 class="services-nav-title">Nuestros Servicios</h4>
+        <p class="services-nav-subtitle">Navega rápidamente</p>
+    </div>
+    
+    <!-- Content -->
+    <div class="services-nav-content">
+        <a href="#" class="service-nav-item active" data-service="agua-potable">
+            <span class="service-nav-icon">
+                <i class="fa fa-tint"></i>
+            </span>
+            <span class="service-nav-text">Análisis de Agua Potable</span>
+        </a>
+        
+        <a href="../piscinas/index.html" class="service-nav-item" data-service="piscinas">
+            <span class="service-nav-icon">
+                <i class="fa fa-swimmer"></i>
+            </span>
+            <span class="service-nav-text">Control de Piscinas</span>
+        </a>
+        
+        <a href="../alimentos/index.html" class="service-nav-item" data-service="alimentos">
+            <span class="service-nav-icon">
+                <i class="fa fa-apple"></i>
+            </span>
+            <span class="service-nav-text">Control de Alimentos</span>
+        </a>
+        
+        <a href="../vida-util/index.html" class="service-nav-item" data-service="vida-util">
+            <span class="service-nav-icon">
+                <i class="fa fa-hourglass-half"></i>
+            </span>
+            <span class="service-nav-text">Estudios Vida Útil</span>
+        </a>
+        
+        <a href="../tablas/index.html" class="service-nav-item" data-service="tablas">
+            <span class="service-nav-icon">
+                <i class="fa fa-utensils"></i>
+            </span>
+            <span class="service-nav-text">Tablas Nutricionales</span>
+        </a>
+        
+        <a href="../tanques/index.html" class="service-nav-item" data-service="tanques">
+            <span class="service-nav-icon">
+                <i class="fa fa-tint"></i>
+            </span>
+            <span class="service-nav-text">Lavado de Tanques</span>
+        </a>
+        
+        <a href="../capacitaciones/index.html" class="service-nav-item" data-service="capacitaciones">
+            <span class="service-nav-icon">
+                <i class="fa fa-graduation-cap"></i>
+            </span>
+            <span class="service-nav-text">Capacitaciones</span>
+        </a>
+        
+        <a href="../tramites/index.html" class="service-nav-item" data-service="tramites">
+            <span class="service-nav-icon">
+                <i class="fa fa-file-text"></i>
+            </span>
+            <span class="service-nav-text">Trámites INVIMA</span>
+        </a>
+    </div>
+    
+    <!-- Footer -->
+    <div class="services-nav-footer">
+        <a href="https://wa.me/573013516969?text=Hola, quiero información sobre análisis de agua potable certificado" 
+           class="nav-cta-button" target="_blank">
+            <i class="fa fa-whatsapp"></i>
+            Cotizar Servicios
+        </a>
+    </div>
+</div>
+
+<script>
+// JavaScript mejorado para posición inferior
+function toggleServicesNav() {
+    const widget = document.getElementById('servicesNavWidget');
+    widget.classList.toggle('open');
+    
+    const isOpen = widget.classList.contains('open');
+    localStorage.setItem('servicesNavOpen', isOpen);
+}
+
+let lastScrollTop = 0;
+function handleScroll() {
+    const widget = document.getElementById('servicesNavWidget');
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+    
+    if (currentScroll > lastScrollTop && currentScroll > 200) {
+        widget.classList.add('scroll-hidden');
+    } else {
+        widget.classList.remove('scroll-hidden');
+    }
+    
+    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    const savedState = localStorage.getItem('servicesNavOpen');
+    if (savedState === 'true') {
+        document.getElementById('servicesNavWidget').classList.add('open');
+    }
+    
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    
+    // Auto-cierre en móvil al tocar fuera
+    document.addEventListener('click', function(e) {
+        const widget = document.getElementById('servicesNavWidget');
+        const isInsideWidget = widget.contains(e.target);
+        
+        if (!isInsideWidget && widget.classList.contains('open') && window.innerWidth <= 768) {
+            widget.classList.remove('open');
+            localStorage.setItem('servicesNavOpen', false);
+        }
+    });
+    
+    // Mostrar widget en primera visita (más discreto)
+    if (!localStorage.getItem('servicesNavSeen')) {
+        setTimeout(() => {
+            const widget = document.getElementById('servicesNavWidget');
+            widget.classList.add('open');
+            localStorage.setItem('servicesNavSeen', 'true');
+            
+            setTimeout(() => {
+                widget.classList.remove('open');
+            }, 4000);
+        }, 4000);
+    }
+});
+</script>
+
+
+
+
+
+
+
+<script>
+// Funciones para tooltips
+function showWhatsAppTooltip() {
+    const tooltip = document.querySelector('.whatsapp-tooltip');
+    if (tooltip) {
+        tooltip.style.opacity = '1';
+        tooltip.style.visibility = 'visible';
+    }
+}
+
+function hideWhatsAppTooltip() {
+    const tooltip = document.querySelector('.whatsapp-tooltip');
+    if (tooltip) {
+        tooltip.style.opacity = '0';
+        tooltip.style.visibility = 'hidden';
+    }
+}
+
+// Función para WhatsApp con mensaje inteligente
+function openWhatsAppWithMessage() {
+    let message = 'Hola, estoy visitando su sitio web y me interesa conocer sobre análisis de agua potable certificado';
+    
+    const phoneNumber = '573013516969';
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    
+    window.open(whatsappUrl, '_blank');
+}
+
+// Auto-ocultar tooltips después de unos segundos (UX mejorada)
+document.addEventListener('DOMContentLoaded', function() {
+    // Toggle menú móvil - Compatible con Bootstrap
+    const toggler = document.querySelector('.navbar-toggler');
+    const collapse = document.getElementById('navbar-wd');
+    
+    if (toggler && collapse) {
+        toggler.addEventListener('click', function() {
+            // Toggle la clase 'show'
+            if (collapse.classList.contains('show')) {
+                collapse.classList.remove('show');
+            } else {
+                collapse.classList.add('show');
+            }
+        });
+
+        // Cerrar menú al hacer click en un enlace (solo móvil)
+        const navLinks = collapse.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth < 992) {
+                    collapse.classList.remove('show');
+                }
+            });
+        });
+    }
+
+    // Mostrar tooltip de WhatsApp brevemente cuando carga la página (solo una vez)
+    if (!localStorage.getItem('whatsapp_tooltip_shown')) {
+        setTimeout(() => {
+            showWhatsAppTooltip();
+            setTimeout(() => {
+                hideWhatsAppTooltip();
+                localStorage.setItem('whatsapp_tooltip_shown', 'true');
+            }, 3000);
+        }, 2000);
+    }
+
+    // Animaciones al hacer scroll
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, observerOptions);
+
+    const elementsToAnimate = document.querySelectorAll('.fade-in');
+    elementsToAnimate.forEach(el => observer.observe(el));
+
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>

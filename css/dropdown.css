@@ -1,0 +1,240 @@
+/* ===================================
+   ESTILOS PARA MENÚ DESPLEGABLE DE SERVICIOS
+   Bio Control Care S.A.S
+   =================================== */
+
+/* DROPDOWN PRINCIPAL */
+.navbar-nav .dropdown {
+    position: relative;
+}
+
+.navbar-nav .dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 0.5em;
+    vertical-align: 0.125em;
+    content: "";
+    border-top: 0.3em solid;
+    border-right: 0.3em solid transparent;
+    border-bottom: 0;
+    border-left: 0.3em solid transparent;
+    transition: transform 0.3s ease;
+}
+
+.navbar-nav .dropdown:hover .dropdown-toggle::after {
+    transform: rotate(180deg);
+}
+
+/* MENÚ DESPLEGABLE */
+.dropdown-menu {
+    min-width: 320px;
+    padding: 15px 0;
+    margin-top: 0;
+    border: none;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 15px 50px rgba(45, 27, 105, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1050;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* HEADERS DEL MENÚ */
+.dropdown-header {
+    display: block;
+    padding: 8px 25px 5px 25px;
+    margin-bottom: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #2D1B69;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    white-space: nowrap;
+    background: linear-gradient(90deg, #f8f9fa, transparent);
+    border-left: 3px solid #42a5f5;
+}
+
+/* ITEMS DEL MENÚ */
+.dropdown-item {
+    display: block;
+    width: 100%;
+    padding: 10px 25px;
+    clear: both;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #666;
+    text-align: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.dropdown-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(135deg, #42a5f5, #2D1B69);
+    transition: width 0.3s ease;
+    z-index: -1;
+}
+
+.dropdown-item:hover::before {
+    width: 4px;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    color: #2D1B69;
+    background: linear-gradient(90deg, rgba(66, 165, 245, 0.1), transparent);
+    transform: translateX(5px);
+}
+
+.dropdown-item:active {
+    color: white;
+    background: linear-gradient(135deg, #42a5f5, #2D1B69);
+}
+
+/* SEPARADORES */
+.dropdown-divider {
+    height: 0;
+    margin: 12px 20px;
+    overflow: hidden;
+    border-top: 1px solid rgba(66, 165, 245, 0.2);
+}
+
+/* EFECTOS ESPECIALES */
+.dropdown-menu::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid white;
+    filter: drop-shadow(0 -2px 4px rgba(0,0,0,0.1));
+}
+
+/* ANIMACIÓN DE ENTRADA */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown:hover .dropdown-menu {
+    animation: slideDown 0.3s ease-out;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991.98px) {
+    .dropdown-menu {
+        position: static;
+        float: none;
+        width: 100%;
+        margin-top: 0;
+        background-color: #f8f9fa;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+    
+    .dropdown-menu::before {
+        display: none;
+    }
+    
+    .dropdown-item {
+        padding: 12px 30px;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    
+    .dropdown-item:hover {
+        background: rgba(66, 165, 245, 0.1);
+        transform: none;
+    }
+    
+    .dropdown-header {
+        background: rgba(45, 27, 105, 0.1);
+        margin-top: 10px;
+    }
+}
+
+/* MEJORAS PARA NAVEGACIÓN MÓVIL */
+@media (max-width: 767.98px) {
+    .dropdown-menu {
+        margin: 10px 0;
+        border-radius: 8px;
+    }
+    
+    .dropdown-item {
+        font-size: 15px;
+        padding: 15px 25px;
+    }
+    
+    .dropdown-header {
+        font-size: 12px;
+        padding: 12px 25px 8px 25px;
+    }
+}
+
+/* ESTADOS ACTIVOS */
+.dropdown-item.active,
+.dropdown-item:active {
+    color: white;
+    text-decoration: none;
+    background: linear-gradient(135deg, #42a5f5, #2D1B69);
+}
+
+/* INDICADORES VISUALES */
+.dropdown-item[href*="#"] {
+    position: relative;
+}
+
+.dropdown-item[href*="#"]::after {
+    content: "⚗️";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+.dropdown-item[href*="capacitaciones"]::after {
+    content: "🎓";
+}
+
+.dropdown-item[href*="tramites"]::after {
+    content: "📋";
+}
+
+.dropdown-item[href*="lavado"]::after {
+    content: "🚿";
+}

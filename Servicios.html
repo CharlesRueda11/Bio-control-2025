@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ 
+    <title>Servicios - Laboratorio Bio Control Care</title>  
+   <meta name="keywords" content="análisis agua potable Bucaramanga, análisis piscinas Floridablanca, laboratorio alimentos Santander, lavado tanques Girón, capacitaciones BPM Piedecuesta, trámites INVIMA Bucaramanga, Resolución 2625 laboratorio">
+<meta name="description" content="Servicios certificados de laboratorio en Bucaramanga: análisis agua potable, piscinas, alimentos, trámites INVIMA, capacitaciones BPM. Resolución 2625/2019. ⏱️ 8-10 días entrega ☎️ 324-646-8535">
+    <meta name="robots" content="index, all, follow">
+    <meta name="author" content="Bio Control Care">
+
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">    
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="plugin/whatsapp-chat-support.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    
+    <style>
+        .services-hero {
+            background: linear-gradient(135deg, #2D1B69, #42a5f5);
+            color: white;
+            padding: 100px 0 60px 0;
+            text-align: center;
+        }
+        
+        .certification-badge {
+            background: rgba(255,255,255,0.2);
+            border: 2px solid rgba(255,255,255,0.3);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .services-grid {
+            padding: 80px 0;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            height: 100%;
+            border: 3px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.5s;
+        }
+        
+        .service-card:hover:before {
+            left: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+            border-color: #42a5f5;
+        }
+        
+        .service-icon {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2.5rem;
+            color: white;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .icon-agua-potable { background: linear-gradient(135deg, #2D1B69, #3949ab); }
+        .icon-piscinas { background: linear-gradient(135deg, #42a5f5, #1976d2); }
+        .icon-alimentos { background: linear-gradient(135deg, #4CAF50, #2E7D32); }
+        .icon-vida-util { background: linear-gradient(135deg, #FF9800, #F57C00); }
+        .icon-tablas { background: linear-gradient(135deg, #9C27B0, #7B1FA2); }
+        .icon-tanques { background: linear-gradient(135deg, #FF5722, #D84315); }
+        .icon-capacitacion { background: linear-gradient(135deg, #607D8B, #455A64); }
+        .icon-invima { background: linear-gradient(135deg, #795548, #5D4037); }
+        
+        .service-card h3 {
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .service-card p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .service-price {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            color: #1976d2;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        .click-indicator {
+            color: #42a5f5;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        
+        /* Modal Styles Optimized */
+        .service-modal .modal-dialog {
+            max-width: 600px;
+        }
+        
+        .service-modal .modal-content {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        
+        .modal-header-custom {
+            padding: 30px;
+            border: none;
+            position: relative;
+            color: white;
+            text-align: center;
+        }
+        
+        .modal-header-agua { background: linear-gradient(135deg, #2D1B69, #3949ab); }
+        .modal-header-piscinas { background: linear-gradient(135deg, #42a5f5, #1976d2); }
+        .modal-header-alimentos { background: linear-gradient(135deg, #4CAF50, #2E7D32); }
+        .modal-header-vida { background: linear-gradient(135deg, #FF9800, #F57C00); }
+        .modal-header-tablas { background: linear-gradient(135deg, #9C27B0, #7B1FA2); }
+        .modal-header-tanques { background: linear-gradient(135deg, #FF5722, #D84315); }
+        .modal-header-capacitacion { background: linear-gradient(135deg, #607D8B, #455A64); }
+        .modal-header-invima { background: linear-gradient(135deg, #795548, #5D4037); }
+        
+        .modal-body-custom {
+            padding: 40px 30px;
+        }
+        
+        .modal-features {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+        
+        .feature-item i {
+            color: #4CAF50;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+        
+        .price-highlight {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .price-value {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: #1976d2;
+            margin-bottom: 8px;
+        }
+        
+        .delivery-time {
+            background: #fff3e0;
+            padding: 12px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            margin: 15px 0;
+            border-left: 4px solid #FF9800;
+        }
+        
+        .contact-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+        
+        .btn-contact {
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-contact:hover {
+            background: #20b358;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .btn-quote {
+            background: linear-gradient(135deg, #42a5f5, #2D1B69);
+            color: white;
+        }
+        
+        .btn-quote:hover {
+            background: linear-gradient(135deg, #2D1B69, #42a5f5);
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .service-card {
+                margin-bottom: 30px;
+                padding: 30px 20px;
+            }
+            
+            .service-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 2rem;
+            }
+            
+            .modal-body-custom {
+                padding: 25px 20px;
+            }
+            
+            .contact-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn-contact {
+                width: 100%;
+                max-width: 200px;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Start header -->
+<header class="top-header">
+    <nav class="navbar header-nav navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="images/biones.png" alt="Bio Control Care Laboratorio"></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-wd" aria-controls="navbar-wd" aria-expanded="false" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbar-wd">
+                <ul class="navbar-nav">
+                    <li><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li><a class="nav-link active" href="servicios.html">Servicios</a></li>
+                    <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- End header -->
+
+<!-- Hero Section -->
+<div class="services-hero">
+    <div class="container">
+        <h1 style="font-size: 3rem; font-weight: bold; margin-bottom: 20px;">Nuestros Servicios Especializados</h1>
+        <p style="font-size: 1.3rem; opacity: 0.9;">Análisis confiables con trazabilidad completa y resultados precisos</p>
+        <p style="font-size: 1.1rem; margin-top: 30px;">Haz click en cualquier servicio para ver información detallada</p>
+    </div>
+</div>
+
+<!-- Services Grid -->
+<section class="services-grid">
+    <div class="container">
+        <div class="row">
+            
+            <!-- Agua Potable -->
+            <div class="col-lg-3 col-md-6 mb-4">
+    <div class="service-card" onclick="navigateToAguaPotable()">
+        <div class="service-icon icon-agua-potable">
+            <i class="fa fa-tint"></i>
+        </div>
+        <h3>Agua Potable</h3>
+        <p>Análisis fisicoquímicos y microbiológicos certificados según normativa vigente.</p>
+        <div class="service-price">Cotización Personalizada</div>
+        <div class="click-indicator">
+            <i class="fa fa-hand-pointer-o"></i> Click para detalles
+        </div>
+    </div>
+</div>
+            
+           <!-- Piscinas -->
+<div class="col-lg-3 col-md-6 mb-4">
+    <div class="service-card" onclick="navigateToPiscinas()">
+        <div class="service-icon icon-piscinas">
+<i class="fas fa-person-swimming"></i>
+        </div>
+        <h3>Piscinas</h3>
+        <p>Control de calidad para aguas de uso recreativo según Resolución 1618 de 2010.</p>
+        <div class="service-price">Cotización Personalizada</div>
+        <div class="click-indicator">
+            <i class="fa fa-hand-pointer-o"></i> Click para detalles
+        </div>
+    </div>
+</div>
+            
+            <!-- Alimentos -->
+            <div class="col-lg-3 col-md-6 mb-4">
+ <div class="service-card" onclick="navigateToAlimentos()"> 
+                       <div class="service-icon icon-alimentos">
+            <i class="fas fa-apple-whole"></i>
+                    </div>
+                    <h3>Control Alimentos</h3>
+                    <p>Análisis microbiológicos y fisicoquímicos para alimentos y bebidas.</p>
+                    <div class="service-price">Cotización Personalizada</div>
+                    <div class="click-indicator">
+                        <i class="fa fa-hand-pointer-o"></i> Click para detalles
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Vida Útil -->
+            <div class="col-lg-3 col-md-6 mb-4">
+ <div class="service-card" onclick="navigateToVida()"> 
+                    <div class="service-icon icon-vida-util">
+            <i class="fas fa-hourglass-half"></i>
+                    </div>
+                    <h3>Vida Útil</h3>
+                    <p>Estudios para determinar la estabilidad y vida útil de productos alimentarios.</p>
+                    <div class="service-price">Cotización</div>
+                    <div class="click-indicator">
+                        <i class="fa fa-hand-pointer-o"></i> Click para detalles
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tablas Nutricionales -->
+            <div class="col-lg-3 col-md-6 mb-4">
+ <div class="service-card" onclick="navigateToTablas()"> 
+                    <div class="service-icon icon-tablas">
+            <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Tablas Nutricionales</h3>
+                    <p>Elaboración según Resolución 810 de 2021 con validación analítica.</p>
+                    <div class="service-price">Cotización Personalizada</div>
+                    <div class="click-indicator">
+                        <i class="fa fa-hand-pointer-o"></i> Click para detalles
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Lavado Tanques -->
+            <div class="col-lg-3 col-md-6 mb-4">
+ <div class="service-card" onclick="navigateToTanques()"> 
+                    <div class="service-icon icon-tanques">
+            <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Lavado Tanques</h3>
+                    <p>Limpieza y desinfección profesional de tanques residenciales e industriales.</p>
+                    <div class="service-price">Cotización Personalizada</div>
+                    <div class="click-indicator">
+                        <i class="fa fa-hand-pointer-o"></i> Click para detalles
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Capacitaciones -->
+            <div class="col-lg-3 col-md-6 mb-4">
+ <div class="service-card" onclick="navigateToCapacitacion()"> 
+                    <div class="service-icon icon-capacitacion">
+            <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Capacitaciones</h3>
+                    <p>Cursos especializados en BPM, manipulación de alimentos y manejo de piscinas.</p>
+                    <div class="service-price">Cotización Personalizada</div>
+                    <div class="click-indicator">
+                        <i class="fa fa-hand-pointer-o"></i> Click para detalles
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trámites INVIMA -->
+            <div class="col-lg-3 col-md-6 mb-4">
+ <div class="service-card" onclick="navigateToTramite()"> 
+                    <div class="service-icon icon-invima">
+            <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Trámites INVIMA</h3>
+                    <p>Gestión integral para registros sanitarios de alimentos y bebidas alcohólicas.</p>
+                    <div class="service-price">Cotización</div>
+                    <div class="click-indicator">
+                        <i class="fa fa-hand-pointer-o"></i> Click para detalles
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- MODALES OPTIMIZADOS -->
+
+<!-- MODAL: Agua Potable -->
+
+<div class="modal fade service-modal" id="aguaPotableModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-agua">
+                <h3><i class="fa fa-tint"></i> Análisis de Agua Potable</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Certificación Oficial -->
+                <div style="background: #e8f4fd; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #2196F3;">
+                    <h6 style="color: #1976d2; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-certificate"></i> Laboratorio Certificado
+                    </h6>
+                    <p style="margin: 0; color: #666;">Autorizado según Resolución 2625 de 2019 para análisis fisicoquímicos y microbiológicos de agua para consumo humano. Garantizamos trazabilidad completa desde la toma de muestra hasta el informe final.</p>
+                </div>
+                
+                <div class="modal-features">
+                    <h5 style="color: #2D1B69; margin-bottom: 20px;">
+                        <i class="fa fa-check-circle"></i> Parámetros Analizados
+                    </h5>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Físicos:</strong> Color, turbiedad, sólidos totales y suspendidos</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Químicos:</strong> pH, cloro, dureza, metales, nitratos, sulfatos</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Microbiológicos:</strong> Coliformes totales, E. coli, bacterias mesófilas</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Incluye:</strong> Toma de muestra profesional y cadena de custodia</span>
+                    </div>
+                </div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según el tipo de análisis, ubicación y frecuencia requerida. Contáctanos para una cotización exacta adaptada a tus necesidades.
+                    </p>
+                </div>
+                
+                <div class="delivery-time">
+                    <i class="fa fa-clock-o" style="color: #FF9800; margin-right: 8px;"></i>
+                    <strong>Tiempo de entrega:</strong> 8 a 10 días hábiles
+                </div>
+                
+                <!-- Servicios Adicionales -->
+                
+<div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+    <h6 style="color: #0369a1; margin-bottom: 15px;">
+        <i class="fa fa-info-circle"></i> Servicios Especializados Adicionales
+    </h6>
+    <ul style="margin: 0; padding-left: 20px; color: #666;">
+        <li>Toma de muestra gratuita en Bucaramanga</li>
+        <li>Programación mensual/bimestral disponible</li>
+        <li>Notificación inmediata de anormalidades</li>
+        <li>Asesoría técnica especializada</li>
+        <li><strong>Concesión de aguas:</strong> Análisis para trámites de concesión</li>
+        <li><strong>Aguas industriales:</strong> Procesos productivos y efluentes</li>
+        <li><strong>Afluentes:</strong> Análisis de aguas residuales y vertimientos</li>
+        <li>Asesoría en cumplimiento normativo ambiental</li>
+    </ul>
+</div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito cotización para análisis de agua potable. ¿Podrían ayudarme con información detallada?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="contacto.html" class="btn-contact btn-quote">
+                        <i class="fa fa-file-text-o"></i> Formulario de Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: Piscinas -->
+
+<div class="modal fade service-modal" id="piscinasModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-piscinas">
+                <h3><i class="fa fa-swimmer"></i> Análisis de Piscinas</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Certificación Específica -->
+                <div style="background: #e3f2fd; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #1976d2;">
+                    <h6 style="color: #1976d2; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-certificate"></i> Cumplimiento Normativo
+                    </h6>
+                    <p style="margin: 0; color: #666;">Análisis según Resolución 1618 de 2010 para aguas de uso recreativo. Garantizamos el cumplimiento de todos los parámetros exigidos para piscinas públicas y privadas.</p>
+                </div>
+                
+                <div class="modal-features">
+                    <h5 style="color: #1976d2; margin-bottom: 20px;">
+                        <i class="fa fa-flask"></i> Parámetros Analizados
+                    </h5>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>pH:</strong> Rango óptimo 6.8 - 7.6 para confort y eficacia del cloro</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Cloro:</strong> Libre, combinado y total según normativa</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Microbiológicos:</strong> Bacterias mesófilas, coliformes, E. coli</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Químicos:</strong> Alcalinidad, dureza total, turbiedad</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Opcional:</strong> Pseudomona aeruginosa (patógeno específico)</span>
+                    </div>
+                </div>
+
+                <!-- Mantenimiento de Plantas de Tratamiento -->
+<div style="background: #e3f2fd; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #1976d2;">
+    <h6 style="color: #1976d2; margin-bottom: 15px;">
+        <i class="fa fa-wrench"></i> Mantenimiento de Sistemas de Operación
+    </h6>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; color: #666;">
+        <div>
+            <strong>Equipos de Filtración:</strong><br>
+            • Mantenimiento preventivo y correctivo<br>
+            • Limpieza de filtros y medios filtrantes<br>
+            • Calibración de sistemas
+        </div>
+        <div>
+            <strong>Sistemas de Bombeo:</strong><br>
+            • Operación y mantenimiento de bombas<br>
+            • Optimización de circulación de agua<br>
+            • Reparación de equipos dosificadores
+        </div>
+    </div>
+    <div style="margin-top: 15px; color: #666;">
+        <strong>Servicios adicionales:</strong> Instalación de equipos, asesoría técnica especializada, programas de mantenimiento preventivo programado.
+    </div>
+</div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según tipo de piscina (pública/privada), parámetros solicitados y frecuencia de monitoreo requerida.
+                    </p>
+                </div>
+                
+                <div class="delivery-time">
+                    <i class="fa fa-clock-o" style="color: #FF9800; margin-right: 8px;"></i>
+                    <strong>Tiempo de entrega:</strong> 5 a 8 días hábiles
+                </div>
+                
+                <!-- Información Específica Piscinas -->
+                <div style="background: #fff8e1; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #f57c00; margin-bottom: 15px;">
+                        <i class="fa fa-info-circle"></i> Recomendaciones Especiales
+                    </h6>
+                    <ul style="margin: 0; padding-left: 20px; color: #666;">
+                        <li>Frecuencia mensual obligatoria para piscinas públicas</li>
+                        <li>Monitoreo quincenal recomendado en temporadas altas</li>
+                        <li>Toma de muestra en horarios de menor actividad</li>
+                        <li>Informe incluye recomendaciones de tratamiento</li>
+                    </ul>
+                </div>
+                
+                <!-- Servicios Adicionales -->
+                <div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #0369a1; margin-bottom: 15px;">
+                        <i class="fa fa-plus-circle"></i> Servicios Complementarios
+                    </h6>
+                    <ul style="margin: 0; padding-left: 20px; color: #666;">
+                        <li>Capacitación en tratamiento de aguas recreativas</li>
+                        <li>Asesoría en dosificación de químicos</li>
+                        <li>Programas de monitoreo continuo</li>
+                        <li>Certificaciones para autoridades sanitarias</li>
+                    </ul>
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito cotización para análisis de piscina. ¿Podrían ayudarme con información sobre frecuencia y parámetros?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="contacto.html" class="btn-contact btn-quote">
+                        <i class="fa fa-file-text-o"></i> Formulario de Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: Control de Alimentos -->
+
+<div class="modal fade service-modal" id="alimentosModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-alimentos">
+                <h3><i class="fa fa-apple"></i> Control de Calidad de Alimentos</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Certificación Específica -->
+                <div style="background: #e8f5e8; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #4CAF50;">
+                    <h6 style="color: #2E7D32; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-certificate"></i> Cumplimiento Normativo Alimentario
+                    </h6>
+                    <p style="margin: 0; color: #666;">Análisis bajo normativas INVIMA y estándares internacionales para alimentos, bebidas y materias primas. Garantizamos la seguridad alimentaria en toda la cadena productiva.</p>
+                </div>
+                
+                <div class="modal-features">
+                    <h5 style="color: #2E7D32; margin-bottom: 20px;">
+                        <i class="fa fa-flask"></i> Tipos de Análisis Disponibles
+                    </h5>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Microbiológicos:</strong> Salmonella, E. coli, Listeria, mohos y levaduras</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Fisicoquímicos:</strong> pH, acidez, °Brix, humedad, cenizas</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Metales pesados:</strong> Plomo, mercurio, cadmio, arsénico</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Bebidas alcohólicas:</strong> Grado alcohólico, metanol, pureza</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Superficies y ambientes:</strong> Higiene en áreas de producción</span>
+                    </div>
+                </div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según el tipo de alimento, matriz de la muestra, parámetros requeridos y urgencia del análisis.
+                    </p>
+                </div>
+                
+                <div class="delivery-time">
+                    <i class="fa fa-clock-o" style="color: #FF9800; margin-right: 8px;"></i>
+                    <strong>Tiempo de entrega:</strong> 5 a 8 días hábiles
+                </div>
+                
+                <!-- Tipos de Productos -->
+                
+<div style="background: #fff3e0; padding: 20px; border-radius: 12px; margin: 20px 0;">
+    <h6 style="color: #f57c00; margin-bottom: 15px;">
+        <i class="fa fa-cutlery"></i> Productos y Matrices que Analizamos
+    </h6>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; color: #666;">
+        <div>• Carnes y embutidos</div>
+        <div>• Lácteos y derivados</div>
+        <div>• <strong>Bebidas alcohólicas</strong> (cerveza, licores)</div>
+        <div>• Bebidas no alcohólicas</div>
+        <div>• Conservas y enlatados</div>
+        <div>• Productos de panadería</div>
+        <div>• Condimentos y especias</div>
+        <div>• Aceites y grasas</div>
+        <div>• Materias primas alimentarias</div>
+        <div>• Productos farmacéuticos</div>
+        <div>• Superficies y ambientes</div>
+        <div>• Agua de procesos industriales</div>
+    </div>
+</div>
+                
+                <!-- Servicios Adicionales -->
+                <div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #0369a1; margin-bottom: 15px;">
+                        <i class="fa fa-plus-circle"></i> Servicios Complementarios
+                    </h6>
+                    <ul style="margin: 0; padding-left: 20px; color: #666;">
+                        <li>Asesoría en implementación de BPM y HACCP</li>
+                        <li>Muestreo en líneas de producción</li>
+                        <li>Monitoreo de puntos críticos de control</li>
+                        <li>Validación de procesos de sanitización</li>
+                        <li>Capacitación en manipulación de alimentos</li>
+                    </ul>
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito cotización para análisis de alimentos. ¿Podrían ayudarme con información sobre los parámetros disponibles?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="contacto.html" class="btn-contact btn-quote">
+                        <i class="fa fa-file-text-o"></i> Formulario de Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: Vida Útil -->
+
+<div class="modal fade service-modal" id="vidaUtilModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-vida">
+                <h3><i class="fa fa-clock-o"></i> Análisis de Vida Útil</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Información Técnica -->
+                <div style="background: #fff3e0; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #FF9800;">
+                    <h6 style="color: #f57c00; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-flask"></i> Estudio Científico Especializado
+                    </h6>
+                    <p style="margin: 0; color: #666;">Determinamos el período óptimo de conservación de productos alimentarios bajo condiciones específicas de almacenamiento, utilizando metodologías validadas y modelos predictivos.</p>
+                </div>
+                
+                <div class="modal-features">
+                    <h5 style="color: #f57c00; margin-bottom: 20px;">
+                        <i class="fa fa-cogs"></i> Metodologías Disponibles
+                    </h5>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Tiempo real:</strong> Monitoreo bajo condiciones normales de almacenamiento</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Acelerado:</strong> Simulación con temperatura elevada y modelos Arrhenius</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Sensorial:</strong> Evaluación de color, olor, sabor y textura</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Microbiológico:</strong> Seguimiento de patógenos y microorganismos</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Fisicoquímico:</strong> Parámetros de calidad y deterioro</span>
+                    </div>
+                </div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según el producto, metodología seleccionada, duración del estudio y número de parámetros a evaluar.
+                    </p>
+                </div>
+                
+                <!-- Duración del Estudio -->
+                <div style="background: #e8f4fd; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #2196F3;">
+                    <h6 style="color: #1976d2; margin-bottom: 15px;">
+                        <i class="fa fa-calendar"></i> Duración del Estudio
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; color: #666;">
+                        <div><strong>Tiempo Real:</strong><br>2 a 12 meses según producto</div>
+                        <div><strong>Acelerado:</strong><br>2 a 8 semanas</div>
+                    </div>
+                </div>
+                
+                <!-- Aplicaciones -->
+                <div style="background: #f3e5f5; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #7b1fa2; margin-bottom: 15px;">
+                        <i class="fa fa-list-alt"></i> Productos que Analizamos
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; color: #666;">
+                        <div>• Productos cárnicos</div>
+                        <div>• Bebidas alcohólicas</div>
+                        <div>• Lácteos y derivados</div>
+                        <div>• Productos de panadería</div>
+                        <div>• Conservas alimentarias</div>
+                        <div>• Salsas y aderezos</div>
+                        <div>• Productos farmacéuticos</div>
+                        <div>• Cosméticos y cuidado personal</div>
+                    </div>
+                </div>
+                
+                <!-- Entregables -->
+                <div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #0369a1; margin-bottom: 15px;">
+                        <i class="fa fa-file-text"></i> Entregables del Estudio
+                    </h6>
+                    <ul style="margin: 0; padding-left: 20px; color: #666;">
+                        <li>Informe técnico completo con metodología aplicada</li>
+                        <li>Gráficos de comportamiento del producto en el tiempo</li>
+                        <li>Recomendaciones de condiciones de almacenamiento</li>
+                        <li>Propuesta de fecha de vencimiento</li>
+                        <li>Protocolo para control de calidad interno</li>
+                    </ul>
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito información sobre estudios de vida útil. ¿Podrían explicarme las metodologías disponibles?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="contacto.html" class="btn-contact btn-quote">
+                        <i class="fa fa-file-text-o"></i> Formulario de Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: Tablas Nutricionales -->
+
+<div class="modal fade service-modal" id="tablasModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-tablas">
+                <h3><i class="fa fa-table"></i> Tablas Nutricionales</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Certificación Específica -->
+                <div style="background: #f3e5f5; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #9C27B0;">
+                    <h6 style="color: #7b1fa2; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-gavel"></i> Cumplimiento Normativo
+                    </h6>
+                    <p style="margin: 0; color: #666;">Elaboración según Resolución 810 de 2021 (etiquetado nutricional en Colombia) y estándares internacionales. Garantizamos el cumplimiento de todas las regulaciones vigentes.</p>
+                </div>
+                
+                <div class="modal-features">
+                    <h5 style="color: #7b1fa2; margin-bottom: 20px;">
+                        <i class="fa fa-calculator"></i> Servicios Incluidos
+                    </h5>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Macronutrientes:</strong> Proteínas, grasas totales, carbohidratos, fibra</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Micronutrientes:</strong> Vitaminas, minerales esenciales, sodio</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Valor energético:</strong> Cálculo de calorías por porción</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Etiquetado frontal:</strong> Sellos "alto en", "bajo en", etc.</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Diseño final:</strong> Etiqueta lista para producción</span>
+                    </div>
+                </div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según la complejidad del producto, metodología de validación requerida y diseño de etiqueta.
+                    </p>
+                </div>
+                
+                <!-- Metodologías -->
+                <div style="background: #e8f4fd; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #2196F3;">
+                    <h6 style="color: #1976d2; margin-bottom: 15px;">
+                        <i class="fa fa-flask"></i> Metodologías Disponibles
+                    </h6>
+                    <div style="color: #666;">
+                        <div style="margin-bottom: 10px;"><strong>Balance de masas:</strong> Cálculo basado en ingredientes y fórmula</div>
+                        <div style="margin-bottom: 10px;"><strong>Validación analítica:</strong> Verificación por laboratorio</div>
+                        <div><strong>Metodología mixta:</strong> Combinación de ambas para mayor precisión</div>
+                    </div>
+                </div>
+                
+                <!-- Productos Específicos -->
+                <div style="background: #fff8e1; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #f57c00; margin-bottom: 15px;">
+                        <i class="fa fa-shopping-basket"></i> Productos que Desarrollamos
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; color: #666;">
+                        <div>• Alimentos procesados</div>
+                        <div>• Bebidas (alcohólicas y no alcohólicas)</div>
+                        <div>• Productos de panadería</div>
+                        <div>• Lácteos y derivados</div>
+                        <div>• Conservas y enlatados</div>
+                        <div>• Snacks y confitería</div>
+                        <div>• Condimentos y salsas</div>
+                        <div>• Suplementos nutricionales</div>
+                    </div>
+                </div>
+                
+                <!-- Servicios Adicionales -->
+                <div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #0369a1; margin-bottom: 15px;">
+                        <i class="fa fa-plus-circle"></i> Servicios Complementarios
+                    </h6>
+                    <ul style="margin: 0; padding-left: 20px; color: #666;">
+                        <li>Asesoría en reformulación para mejorar perfil nutricional</li>
+                        <li>Diseño gráfico de etiquetas según normativa</li>
+                        <li>Actualización de etiquetas por cambios normativos</li>
+                        <li>Capacitación en interpretación de tablas nutricionales</li>
+                        <li>Soporte para auditorías de autoridades sanitarias</li>
+                    </ul>
+                </div>
+                
+                <!-- Tiempo de entrega -->
+                <div class="delivery-time">
+                    <i class="fa fa-clock-o" style="color: #FF9800; margin-right: 8px;"></i>
+                    <strong>Tiempo de entrega:</strong> 5 a 10 días hábiles según complejidad
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito elaborar tabla nutricional para mi producto. ¿Podrían explicarme el proceso y metodologías?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="contacto.html" class="btn-contact btn-quote">
+                        <i class="fa fa-file-text-o"></i> Formulario de Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: Lavado de Tanques -->
+
+<div class="modal fade service-modal" id="tanquesModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-tanques">
+                <h3><i class="fa fa-shower"></i> Lavado y Desinfección de Tanques</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Información del Servicio -->
+                <div style="background: #ffebee; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #FF5722;">
+                    <h6 style="color: #d84315; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-certificate"></i> Servicio Profesional Certificado
+                    </h6>
+                    <p style="margin: 0; color: #666;">Limpieza y desinfección profesional con certificado de calidad. Personal capacitado y productos especializados para garantizar agua segura y libre de contaminantes.</p>
+                </div>
+                
+                <div class="modal-features">
+                    <h5 style="color: #d84315; margin-bottom: 20px;">
+                        <i class="fa fa-list-ol"></i> Proceso Completo Paso a Paso
+                    </h5>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>1. Inspección inicial:</strong> Evaluación del estado del tanque y agua</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>2. Vaciado completo:</strong> Extracción total del agua y sedimentos</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>3. Limpieza mecánica:</strong> Remoción de biofilm y adherencias</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>4. Lavado especializado:</strong> Detergentes biodegradables certificados</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>5. Desinfección:</strong> Hipoclorito de sodio al 200 ppm (OMS)</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>6. Enjuague final:</strong> Eliminación total de residuos químicos</span>
+                    </div>
+                </div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según capacidad del tanque, tipo de material, ubicación, grado de suciedad y accesibilidad.
+                    </p>
+                </div>
+                
+                <!-- Tipos de Tanques -->
+                <div style="background: #e8f4fd; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #2196F3;">
+                    <h6 style="color: #1976d2; margin-bottom: 15px;">
+                        <i class="fa fa-home"></i> Tipos de Tanques que Atendemos
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; color: #666;">
+                        <div><strong>Por ubicación:</strong><br>• Elevados<br>• Subterráneos<br>• A nivel del suelo</div>
+                        <div><strong>Por material:</strong><br>• Plástico/Polietileno<br>• Concreto/Cemento<br>• Acero inoxidable</div>
+                    </div>
+                </div>
+                
+                <!-- Sectores -->
+                <div style="background: #fff8e1; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #f57c00; margin-bottom: 15px;">
+                        <i class="fa fa-building"></i> Sectores que Atendemos
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; color: #666;">
+                        <div>• Residencial (casas, apartamentos)</div>
+                        <div>• Comercial (hoteles, restaurantes)</div>
+                        <div>• Industrial (fábricas, plantas)</div>
+                        <div>• Institucional (colegios, hospitales)</div>
+                        <div>• Condominios y conjuntos</div>
+                        <div>• Edificios empresariales</div>
+                    </div>
+                </div>
+                
+                <!-- Certificación y Garantía -->
+                <div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #0369a1; margin-bottom: 15px;">
+                        <i class="fa fa-shield"></i> Certificación y Garantías
+                    </h6>
+                    <ul style="margin: 0; padding-left: 20px; color: #666;">
+                        <li>Certificado oficial de desinfección</li>
+                        <li>Registro fotográfico del proceso</li>
+                        <li>Personal técnico especializado y asegurado</li>
+                        <li>Productos químicos certificados por INVIMA</li>
+                        <li>Cumplimiento normativas sanitarias vigentes</li>
+                        <li>Recomendaciones de mantenimiento preventivo</li>
+                    </ul>
+                </div>
+                
+                <!-- Frecuencia Recomendada -->
+                <div class="delivery-time">
+                    <i class="fa fa-calendar" style="color: #FF9800; margin-right: 8px;"></i>
+                    <strong>Frecuencia recomendada:</strong> Cada 6 meses o según uso
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito servicio de lavado de tanque. ¿Podrían darme información sobre el proceso y costos?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="tel:3246468535" class="btn-contact btn-quote">
+                        <i class="fa fa-phone"></i> Llamar Directamente
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: Capacitaciones -->
+
+<div class="modal fade service-modal" id="capacitacionModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-capacitacion">
+                <h3><i class="fa fa-graduation-cap"></i> Capacitaciones Especializadas</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Información Académica -->
+                <div style="background: #eceff1; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #607D8B;">
+                    <h6 style="color: #455a64; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-certificate"></i> Formación Profesional Certificada
+                    </h6>
+                    <p style="margin: 0; color: #666;">Cursos especializados con certificación oficial avalada por expertos del sector. Material didáctico actualizado y metodología práctica para empresas y profesionales.</p>
+                </div>
+                
+               <div class="modal-features">
+    <h5 style="color: #455a64; margin-bottom: 20px;">
+        <i class="fa fa-book"></i> Cursos Especializados Disponibles
+    </h5>
+    <div class="feature-item">
+        <i class="fa fa-check-circle"></i>
+        <span><strong>Manipulación de Alimentos:</strong> BPM, HACCP y seguridad alimentaria</span>
+    </div>
+    <div class="feature-item">
+        <i class="fa fa-check-circle"></i>
+        <span><strong>Buenas Prácticas de Manufactura (BPM):</strong> Implementación, auditoría y sistemas de gestión</span>
+    </div>
+    <div class="feature-item">
+        <i class="fa fa-check-circle"></i>
+        <span><strong>Tratamiento y Uso de Aguas Recreativas:</strong> Manejo técnico especializado de piscinas</span>
+    </div>
+    <div class="feature-item">
+        <i class="fa fa-check-circle"></i>
+        <span><strong>Seguridad Industrial:</strong> Prevención de riesgos laborales y normativa vigente</span>
+    </div>
+    <div class="feature-item">
+        <i class="fa fa-check-circle"></i>
+        <span><strong>Salud Ocupacional:</strong> Bienestar laboral, medicina del trabajo y prevención</span>
+    </div>
+</div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según el curso, número de participantes, modalidad y duración. Descuentos especiales para grupos empresariales.
+                    </p>
+                </div>
+                
+                <!-- Modalidades -->
+                <div style="background: #e8f4fd; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #2196F3;">
+                    <h6 style="color: #1976d2; margin-bottom: 15px;">
+                        <i class="fa fa-laptop"></i> Modalidades de Capacitación
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; color: #666; text-align: center;">
+                        <div style="background: rgba(33, 150, 243, 0.1); padding: 15px; border-radius: 8px;">
+                            <strong>Presencial</strong><br>
+                            <small>En nuestras instalaciones o en su empresa</small>
+                        </div>
+                        <div style="background: rgba(33, 150, 243, 0.1); padding: 15px; border-radius: 8px;">
+                            <strong>Virtual</strong><br>
+                            <small>Plataforma interactiva en línea</small>
+                        </div>
+                        <div style="background: rgba(33, 150, 243, 0.1); padding: 15px; border-radius: 8px;">
+                            <strong>Mixta</strong><br>
+                            <small>Combinación teórica y práctica</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sectores Dirigidos -->
+                <div style="background: #fff8e1; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #f57c00; margin-bottom: 15px;">
+                        <i class="fa fa-users"></i> Sectores y Empresas
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; color: #666;">
+                        <div>• Industria alimentaria</div>
+                        <div>• Restaurantes y hoteles</div>
+                        <div>• Instituciones educativas</div>
+                        <div>• Centros de salud</div>
+                        <div>• Clubes y centros recreativos</div>
+                        <div>• Empresas manufactureras</div>
+                        <div>• Panaderías y pastelerías</div>
+                        <div>• Cooperativas y fundaciones</div>
+                    </div>
+                </div>
+                
+                <!-- Incluye -->
+                <div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #0369a1; margin-bottom: 15px;">
+                        <i class="fa fa-gift"></i> Incluye con Cada Curso
+                    </h6>
+                   <ul style="margin: 0; padding-left: 20px; color: #666;">
+    <li>Material didáctico digital y físico actualizado</li>
+    <li>Certificado oficial con validez nacional</li>
+    <li>Evaluación práctica y teórica</li>
+    <li><strong>Exámenes de cumplimiento normativo</strong> según requerimientos legales</li>
+    <li>Certificación de competencias laborales</li>
+    <li>Asesoría post-capacitación por 30 días</li>
+    <li>Acceso a actualizaciones normativas</li>
+    <li>Registro en plataforma de seguimiento</li>
+</ul>
+                </div>
+                
+                <!-- Duración -->
+                <div class="delivery-time">
+                    <i class="fa fa-clock-o" style="color: #FF9800; margin-right: 8px;"></i>
+                    <strong>Duración:</strong> 8 a 24 horas según curso y nivel
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito información sobre capacitaciones para mi empresa. ¿Qué cursos tienen disponibles?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="contacto.html" class="btn-contact btn-quote">
+                        <i class="fa fa-file-text-o"></i> Formulario de Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: Trámites INVIMA -->
+
+<div class="modal fade service-modal" id="invimaModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header-custom modal-header-invima">
+                <h3><i class="fa fa-file-text"></i> Trámites INVIMA</h3>
+                <button type="button" class="close" data-dismiss="modal" style="color: white; opacity: 1; position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 2rem;">
+                    <span>&times;</span>
+                </button>
+            </div>
+            <div class="modal-body-custom">
+                <!-- Experiencia Regulatoria -->
+                <div style="background: #efebe9; padding: 20px; border-radius: 12px; margin: 0 0 25px 0; border-left: 4px solid #795548;">
+                    <h6 style="color: #5d4037; margin-bottom: 10px; font-weight: bold;">
+                        <i class="fa fa-shield"></i> Experiencia Regulatoria Especializada
+                    </h6>
+                    <p style="margin: 0; color: #666;">Gestión integral de trámites ante INVIMA con amplia experiencia en registros sanitarios, notificaciones sanitarias y permisos de funcionamiento para alimentos y bebidas alcohólicas.</p>
+                </div>
+                
+                <div class="modal-features">
+                    <h5 style="color: #5d4037; margin-bottom: 20px;">
+                        <i class="fa fa-clipboard"></i> Servicios Integrales Incluidos
+                    </h5>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Dossier técnico completo:</strong> Protocolos, fichas técnicas, etiquetas</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Implementación BPM/HACCP:</strong> Sistemas de gestión de calidad</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Acompañamiento en inspecciones:</strong> Preparación y seguimiento</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Análisis de laboratorio:</strong> Todos los requeridos por normativa</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa fa-check-circle"></i>
+                        <span><strong>Renovaciones y modificaciones:</strong> Gestión de registros existentes</span>
+                    </div>
+                </div>
+                
+                <!-- Cotización Personalizada -->
+                <div style="background: linear-gradient(135deg, #e8f5e8, #c8e6c9); padding: 30px; border-radius: 15px; text-align: center; margin: 25px 0; border-left: 5px solid #4CAF50;">
+                    <div style="font-size: 1.3rem; font-weight: bold; color: #2E7D32; margin-bottom: 8px;">
+                        Cotización Personalizada
+                    </div>
+                    <p style="color: #666; font-size: 1rem; margin: 0;">
+                        El precio varía según el tipo de registro, complejidad del producto, documentación requerida y tiempos del proceso.
+                    </p>
+                </div>
+                
+                <!-- Tipos de Trámites -->
+                <div style="background: #e8f4fd; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #2196F3;">
+                    <h6 style="color: #1976d2; margin-bottom: 15px;">
+                        <i class="fa fa-list"></i> Tipos de Trámites que Gestionamos
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; color: #666;">
+                        <div>
+                            <strong>Registros Sanitarios:</strong><br>
+                            • Alimentos procesados<br>
+                            • Bebidas alcohólicas<br>
+                            • Aditivos alimentarios
+                        </div>
+                        <div>
+                            <strong>Notificaciones Sanitarias:</strong><br>
+                            • Alimentos naturales<br>
+                            • Suplementos dietarios<br>
+                            • Materias primas
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proceso y Tiempos -->
+                <div style="background: #fff8e1; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #f57c00; margin-bottom: 15px;">
+                        <i class="fa fa-calendar"></i> Proceso y Tiempos Estimados
+                    </h6>
+                    <div style="color: #666;">
+                        <div style="margin-bottom: 12px;">
+                            <strong>Fase 1 - Preparación documental:</strong> 2-4 semanas<br>
+                            <small>Elaboración de dossier, análisis de laboratorio, BPM</small>
+                        </div>
+                        <div style="margin-bottom: 12px;">
+                            <strong>Fase 2 - Radicación INVIMA:</strong> 1 semana<br>
+                            <small>Presentación oficial y seguimiento</small>
+                        </div>
+                        <div>
+                            <strong>Fase 3 - Respuesta INVIMA:</strong> 3-6 meses<br>
+                            <small>Evaluación, inspección y expedición del registro</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Productos Especializados -->
+                <div style="background: #f3e5f5; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #7b1fa2; margin-bottom: 15px;">
+                        <i class="fa fa-star"></i> Productos con Experiencia Comprobada
+                    </h6>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; color: #666;">
+                        <div>• Cerveza artesanal y comercial</div>
+                        <div>• Licores y destilados</div>
+                        <div>• Conservas y encurtidos</div>
+                        <div>• Productos cárnicos</div>
+                        <div>• Lácteos y derivados</div>
+                        <div>• Condimentos y salsas</div>
+                        <div>• Productos de panadería</div>
+                        <div>• Suplementos nutricionales</div>
+                    </div>
+                </div>
+                
+                <!-- Garantías -->
+                <div style="background: #f0f9ff; padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <h6 style="color: #0369a1; margin-bottom: 15px;">
+                        <i class="fa fa-handshake-o"></i> Nuestro Compromiso
+                    </h6>
+                    <ul style="margin: 0; padding-left: 20px; color: #666;">
+                        <li>Seguimiento permanente del proceso</li>
+                        <li>Comunicación constante con el cliente</li>
+                        <li>Respaldo hasta la obtención del registro</li>
+                        <li>Asesoría post-registro para cumplimiento normativo</li>
+                        <li>Experiencia en resolución de observaciones INVIMA</li>
+                    </ul>
+                </div>
+                
+                <!-- Duración Total -->
+                <div class="delivery-time">
+                    <i class="fa fa-hourglass-half" style="color: #FF9800; margin-right: 8px;"></i>
+                    <strong>Duración total:</strong> 4 a 8 meses según tipo de registro
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/573013516969?text=Hola, necesito asesoría para trámite INVIMA de mi producto. ¿Podrían explicarme el proceso y requisitos?" class="btn-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                    </a>
+                    <a href="contacto.html" class="btn-contact btn-quote">
+                        <i class="fa fa-file-text-o"></i> Formulario de Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Start Footer -->
+<footer class="footer-box">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <p class="footer-company-name">All Rights Reserved. &copy; 2025 <a href="#">Bio Control Care</a> | Certificado Resolución 2625 de 2019</p>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- End Footer -->
+<a href="#" id="scroll-to-top" class="new-btn-d br-2"><i class="fa fa-angle-up"></i></a>
+
+
+<!-- floating-buttons.html - Para incluir en todas las páginas -->
+
+<!-- Botones Flotantes Mejorados -->
+<div id="floating-buttons">
+    <!-- Botón WhatsApp Mejorado -->
+    <div id="whatsapp-float" style="position: fixed; right: 30px; bottom: 30px; z-index: 1000;">
+        <div class="whatsapp-tooltip" style="position: absolute; right: 80px; top: 50%; transform: translateY(-50%); background: #128C7E; color: white; padding: 12px 18px; border-radius: 20px; font-size: 14px; font-weight: bold; white-space: nowrap; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3); opacity: 0; visibility: hidden; transition: all 0.3s ease; pointer-events: none;">
+            ¡Hola! ¿En qué te podemos ayudar?
+            <div style="position: absolute; right: -8px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 8px solid #128C7E; border-top: 8px solid transparent; border-bottom: 8px solid transparent;"></div>
+        </div>
+        
+        <div onclick="openWhatsAppWithMessage()" style="background: linear-gradient(135deg, #25D366, #128C7E); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4); cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;" 
+             onmouseover="showWhatsAppTooltip()" onmouseout="hideWhatsAppTooltip()">
+            
+            <!-- Efecto de pulse -->
+            <div style="position: absolute; width: 100%; height: 100%; border-radius: 50%; background: rgba(37, 211, 102, 0.3); animation: whatsappPulse 2s infinite;"></div>
+            
+            <i class="fab fa-whatsapp" style="color: white; font-size: 1.8rem; position: relative; z-index: 2;"></i>
+        </div>
+    </div>
+
+</div>
+
+<!-- CSS y JavaScript para los botones flotantes -->
+<style>
+@keyframes whatsappPulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.7;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Efectos hover mejorados */
+#whatsapp-float div:first-child:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+}
+
+#calculator-float div:last-child:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(255, 152, 0, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #calculator-float {
+        bottom: 110px;
+    }
+}
+
+/* Animación de entrada */
+#floating-buttons > div {
+    animation: slideInRight 0.5s ease-out;
+}
+
+#calculator-float {
+    animation-delay: 0.1s;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+</style>
+
+<script>
+// Funciones para tooltips
+function showWhatsAppTooltip() {
+    const tooltip = document.querySelector('.whatsapp-tooltip');
+    if (tooltip) {
+        tooltip.style.opacity = '1';
+        tooltip.style.visibility = 'visible';
+    }
+}
+
+function hideWhatsAppTooltip() {
+    const tooltip = document.querySelector('.whatsapp-tooltip');
+    if (tooltip) {
+        tooltip.style.opacity = '0';
+        tooltip.style.visibility = 'hidden';
+    }
+}
+
+function showCalcTooltip() {
+    const tooltip = document.querySelector('.calc-tooltip');
+    if (tooltip) {
+        tooltip.style.opacity = '1';
+        tooltip.style.visibility = 'visible';
+    }
+}
+
+function hideCalcTooltip() {
+    const tooltip = document.querySelector('.calc-tooltip');
+    if (tooltip) {
+        tooltip.style.opacity = '0';
+        tooltip.style.visibility = 'hidden';
+    }
+}
+
+// Función para WhatsApp con mensaje inteligente
+function openWhatsAppWithMessage() {
+    let message = 'Hola, estoy visitando su sitio web';
+    
+    // Detectar página actual y personalizar mensaje
+    const currentPage = window.location.pathname;
+    if (currentPage.includes('servicios')) {
+        message = 'Hola, estoy interesado en sus servicios de laboratorio. ¿Podrían ayudarme?';
+    } else if (currentPage.includes('contacto')) {
+        message = 'Hola, me gustaría solicitar una cotización. ¿Podrían contactarme?';
+    } else if (currentPage.includes('nosotros')) {
+        message = 'Hola, me interesa conocer más sobre Bio Control Care. ¿Podrían brindarme información?';
+    } else {
+        message = 'Hola, estoy visitando su sitio web y me interesa conocer sus servicios. ¿Podrían ayudarme?';
+    }
+    
+    const phoneNumber = '573013516969';
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    
+    window.open(whatsappUrl, '_blank');
+}
+
+// Auto-ocultar tooltips después de unos segundos (UX mejorada)
+document.addEventListener('DOMContentLoaded', function() {
+    // Mostrar tooltip de WhatsApp brevemente cuando carga la página (solo una vez)
+    if (!localStorage.getItem('whatsapp_tooltip_shown')) {
+        setTimeout(() => {
+            showWhatsAppTooltip();
+            setTimeout(() => {
+                hideWhatsAppTooltip();
+                localStorage.setItem('whatsapp_tooltip_shown', 'true');
+            }, 3000);
+        }, 2000);
+    }
+});
+</script>
+
+
+	
+	<script src="plugin/components/jQuery/jquery-1.11.3.min.js"></script>
+	<script src="plugin/components/moment/moment.min.js"></script>
+	<script src="plugin/components/moment/moment-timezone-with-data.min.js"></script>
+	<script src="plugin/whatsapp-chat-support.js"></script>
+	<script>
+		$('#button-w').whatsappChatSupport({
+			defaultMsg: '',
+		});
+	</script>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script src="js/jquery.pogo-slider.min.js"></script> 
+	<script src="js/slider-index.js"></script>
+	<script src="js/smoothscroll.js"></script>
+	<script src="js/TweenMax.min.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/isotope.min.js"></script>	
+	<script src="js/images-loded.min.js"></script>	
+	<script src="js/custom.js"></script>
+    <!-- Chatbot Widget -->
+<script src="js/chatbot-widget.js"></script>
+
+<script>
+function navigateToAguaPotable() {
+    // Crear la ruta correcta
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/agua-potable/index.html';
+    } else {
+        targetPath = './servicios/agua-potable/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+
+function navigateToPiscinas() {
+    // Crear la ruta correcta para piscinas
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/piscinas/index.html';
+    } else {
+        targetPath = './servicios/piscinas/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+
+
+function navigateToAlimentos() {
+    // Crear la ruta correcta para piscinas
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/alimentos/index.html';
+    } else {
+        targetPath = './servicios/alimentos/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+
+function navigateToVida() {
+    // Crear la ruta correcta para piscinas
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/vida-util/index.html';
+    } else {
+        targetPath = './servicios/vida-util/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+
+function navigateToTablas() {
+    // Crear la ruta correcta para piscinas
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/tablas/index.html';
+    } else {
+        targetPath = './servicios/tablas/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+
+function navigateToTanques() {
+    // Crear la ruta correcta para piscinas
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/tanques/index.html';
+    } else {
+        targetPath = './servicios/tanques/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+
+function navigateToCapacitacion() {
+    // Crear la ruta correcta para piscinas
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/capacitaciones/index.html';
+    } else {
+        targetPath = './servicios/capacitaciones/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+
+function navigateToTramite() {
+    // Crear la ruta correcta para piscinas
+    const currentPath = window.location.pathname;
+    let targetPath;
+    
+    if (currentPath.includes('servicios.html') || currentPath.endsWith('/')) {
+        targetPath = 'servicios/tramites/index.html';
+    } else {
+        targetPath = './servicios/tramites/index.html';
+    }
+    
+    window.location.href = targetPath;
+}
+</script>
+
+	
+
+</body>
+</html>
+
